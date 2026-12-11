@@ -9,12 +9,13 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 
 - **推送方式**：通过环境变量 `FEISHU_WEBHOOK_URL` 推送每日早报至飞书群机器人。
   - 发送前检查环境变量 `FEISHU_WEBHOOK_URL` 是否存在且非空；若缺失，停止推送并明确报错提示配置该环境变量。
-  - 优先采用飞书自定义机器人 Webhook（`POST $FEISHU_WEBHOOK_URL`，`Content-Type: application/json`），支持 `interactive`（Markdown 卡片）或 `text` 消息体；若早报过长接近单条消息上限，按章节安全分段推送，确保完整送达并校验响应状态码（`code == 0` 或 `StatusCode == 0`）。
+  - 统一采用飞书自定义机器人交互式卡片 **Schema 2.0 Markdown 格式**（`POST $FEISHU_WEBHOOK_URL`，`msg_type: "interactive"`，`card.schema: "2.0"`，`body.elements` 使用 `markdown` 组件），确保表格、加粗和链接排版清晰，且**每条卡片标题或正文均包含关键词“加勒比”**；若早报过长接近单条上限，按章节自动拆分为两条卡片发送，并校验响应状态码（`code == 0` 或 `StatusCode == 0`）。
+  - **零新增心跳提示**：若当日去重及初筛后有效新增情报为 `0` 条，仍须向飞书发送一条简短的巡检确认卡片（标题含“加勒比”，如 `✅ 加勒比建工情报每日巡检 | YYYY-MM-DD（今日无新增）`），注明已巡检数据源数量、去重/淘汰条数、异常站点（如有）及“今日无新增”状态，用于确认定时任务存活。
 - **运行环境**：`Remote` 模式。
   - 每次执行完成后，必须自动将更新后的 `seen_history.json` 和当日 `data/YYYY-MM-DD.json` 存档提交（`git commit`）并推送（`git push`）回关联的远程 Git 仓库，确保下一次定时任务能够继承最新去重历史与数据沉淀。
 - **持久化文件约定**：
-  - `seen_history.json`（项目根目录）：JSON 数组，记录已处理条目的 `url`、`title_hash`（标题规范化哈希）、`title` 及 `seen_date`（`YYYY-MM-DD`），防止每日重复抓取与重复推送。
-  - `data/YYYY-MM-DD.json`（项目 `data/` 目录）：按天保存阶段一输出的保留条目 JSON 数组，用于后续按周/月汇总统计加勒比市场进口需求最高的建工品类。
+  - `seen_history.json`（项目根目录）：JSON 数组，同时记录当次**保留**（`should_keep: true`）与**淘汰**（`should_keep: false`）的全部已扫描条目，防止后续每天重复评估同一批噪音。每条记录包含：`url`（标准化后的 URL：协议与域名小写、去除末尾 `/`、剔除 `utm_*`/`fbclid` 等追踪参数及 `#fragment`）、`url_hash`（标准化 URL 的 SHA-256 哈希）、`title_en`（原文英文标题）、`title_hash`（规范化原文英文标题的 SHA-256 哈希）、`kept`（布尔值 `true`/`false`）及 `seen_date`（`YYYY-MM-DD`）。
+  - `data/YYYY-MM-DD.json`（项目 `data/` 目录）：按天保存阶段一输出的保留条目（`should_keep: true`）JSON 数组，用于后续按周/月汇总统计加勒比市场进口需求最高的建工品类。
 
 ---
 
@@ -44,7 +45,7 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 
 ## 4. 社交媒体与反爬规避策略（不硬爬登录墙）
 - **禁止直接模拟登录抓取 Facebook**，避免触发风控。
-- 优先采用“搜索引擎侧翼采集”每日检索最近 24–48 小时内收录的公开动态，示例检索词：
+- 优先采用“搜索引擎侧翼采集”每日检索**最近 7 天**内收录的公开动态（鉴于搜索引擎收录 Facebook 存在延迟，放宽至 7 天窗口并依靠 `seen_history.json` 自动去重），示例检索词：
   `site:facebook.com ("Saint Lucia" OR "Caribbean") ("tender" OR "construction" OR "hardware" OR "contractor" OR "building materials" OR "machinery" OR "tools" OR "Rayneau")`
 - 重点关注的本地机构与商家信号：Government of Saint Lucia (GIS)、SLASPA、Invest Saint Lucia、Saint Lucia Customs、Rayneau Construction、Hardware Express 及本地建筑承包商动态。
 - 若后续环境中接入了专用订阅邮箱（如 CDB/In-tend/Chamber 通知邮件）、RSS 订阅源或 Apify 接口，一并纳入每日输入源统一清洗。
@@ -214,8 +215,10 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 # 四、 每日自动化执行流程要求
 
 以后定时触发该技能时，严格按以下顺序执行：
-1. **读取去重历史**：读取项目根目录的 `seen_history.json`，获取历史已处理的 URL 及标题哈希列表；
-2. **分级采集新增条目**：依次访问【一】中的全部数据源并执行社媒侧翼搜索，过滤掉 `seen_history.json` 中已存在的条目，提取当日新增条目（单个站点若超时或报错则跳过，记录错误源名称并在早报末尾简短注明，不得中断整体流程）；
-3. **阶段一初筛与归档**：将新增条目按每批不超过 10 条、严格遵循【二】的规则逐批打分和结构化提取，把保留（`should_keep: true`）的 JSON 结果按天写入 `data/YYYY-MM-DD.json`（若当日无保留条目则写入空数组 `[]`）；
-4. **阶段二早报生成与飞书推送**：将阶段一筛出的 `should_keep: true` 且评分 ≥ 5 分的条目按【三】的模板生成当日早报（若当日某站点抓取异常，在早报末尾附简短数据源状态说明），通过环境变量 `FEISHU_WEBHOOK_URL` 推送至飞书群机器人；
-5. **更新历史与 Remote Git 同步**：将本次新增处理过的 URL 和标题哈希追加写入 `seen_history.json` 并持久化保存；随后在 `Remote` 环境下执行 `git add seen_history.json data/YYYY-MM-DD.json`、`git commit`（如 `chore(intel): archive YYYY-MM-DD daily intel`）并 `git push` 回关联仓库，完成闭环存档。
+1. **读取去重历史**：读取项目根目录的 `seen_history.json`，加载全部历史已扫描记录（含 `kept: true` 与 `kept: false`）的标准化 `url` / `url_hash` 及原文英文标题 `title_hash` 集合；
+2. **分级采集与初筛前去重**：依次访问【一】中的全部数据源并执行最近 7 天窗口的社媒侧翼搜索；对每条抓到的原始信息，先计算标准化 URL（协议/域名小写、去末尾 `/`、剔除追踪参数与 `#fragment`）的 `url_hash` 及原文英文标题（去首尾空格、转小写、合并多余空白）的 `title_hash`，凡已存在于 `seen_history.json` 的一律在进入阶段一前直接跳过（单个站点若超时或报错则跳过，记录异常源名称并在早报或心跳卡片末尾注明，不得中断整体流程）；
+3. **阶段一初筛与归档**：将去重后的新增原始条目按每批不超过 10 条、严格遵循【二】的规则逐批打分和结构化提取，把保留（`should_keep: true`）的 JSON 结果按天写入 `data/YYYY-MM-DD.json`（若当日无保留条目则写入空数组 `[]`）；
+4. **阶段二早报生成或“零新增”心跳推送**：
+   - 若阶段一筛出的 `should_keep: true` 且评分 ≥ 5 分的有效条目 **≥ 1 条**：按【三】的模板生成当日早报（末尾附异常数据源说明，如有），通过环境变量 `FEISHU_WEBHOOK_URL` 以飞书交互式卡片 Schema 2.0 Markdown 格式推送（标题含“加勒比”，超长时自动拆分为两条卡片）；
+   - 若有效新增情报为 **`0` 条**：向 `FEISHU_WEBHOOK_URL` 发送一条简短的“零新增”心跳确认卡片（Schema 2.0 `interactive`，标题含“加勒比”，如 `✅ 加勒比建工情报每日巡检 | YYYY-MM-DD（今日无新增）`），说明本次已巡检数据源数量、历史去重/本轮淘汰条数、异常站点（如有）及定时任务存活状态；
+5. **全量更新历史与 Remote Git 同步**：将本次所有新扫描条目——包括**保留条目**（`"kept": true`）与**被淘汰噪音条目**（`"kept": false`）——按标准化 `url`、`url_hash`、原文英文标题 `title_en`、`title_hash`、`kept`、`seen_date` 格式追加写入 `seen_history.json` 并持久化保存，避免次日重复评估噪音；随后在 `Remote` 环境下执行 `git add seen_history.json data/YYYY-MM-DD.json`、`git commit`（如 `chore(intel): archive YYYY-MM-DD daily intel`）并 `git push` 回关联仓库，完成闭环存档。
