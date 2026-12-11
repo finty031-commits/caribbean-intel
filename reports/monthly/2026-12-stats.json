@@ -1,0 +1,1616 @@
+{
+  "target_month": "2026-12",
+  "is_provisional_sample": true,
+  "overview": {
+    "days_covered": 1,
+    "dates": [
+      "2026-12-11"
+    ],
+    "source_files": [
+      "data/2026-12-11.json"
+    ],
+    "total_valid_items": 29,
+    "tier_counts": {
+      "S": 8,
+      "A": 12,
+      "B": 9
+    },
+    "tier_percentages": {
+      "S": 27.6,
+      "A": 41.4,
+      "B": 31.0
+    },
+    "demand_signal_distribution": {
+      "政府招标": 12,
+      "中标待采购": 4,
+      "政策/清关动态": 6,
+      "商业/私营项目": 3,
+      "本地商超主推/促销": 4
+    },
+    "import_dependency_distribution": {
+      "High": 23,
+      "N/A": 6
+    },
+    "high_import_dependency_pct_all": 79.3,
+    "high_import_dependency_pct_non_policy": 100.0
+  },
+  "category_weighted_ranking": [
+    {
+      "category": "主体结构与钢材",
+      "count": 9,
+      "weighted_score": 64.5,
+      "dominant_signals": [
+        "政府招标",
+        "中标待采购",
+        "商业/私营项目"
+      ],
+      "signal_breakdown": {
+        "政府招标": 6,
+        "中标待采购": 2,
+        "商业/私营项目": 1
+      }
+    },
+    {
+      "category": "电气照明与新能源",
+      "count": 10,
+      "weighted_score": 52.5,
+      "dominant_signals": [
+        "政府招标",
+        "商业/私营项目",
+        "本地商超主推/促销"
+      ],
+      "signal_breakdown": {
+        "政府招标": 5,
+        "中标待采购": 1,
+        "商业/私营项目": 2,
+        "本地商超主推/促销": 2
+      }
+    },
+    {
+      "category": "室内装饰与饰面",
+      "count": 8,
+      "weighted_score": 41.4,
+      "dominant_signals": [
+        "政府招标",
+        "商业/私营项目",
+        "本地商超主推/促销"
+      ],
+      "signal_breakdown": {
+        "中标待采购": 1,
+        "政府招标": 3,
+        "商业/私营项目": 2,
+        "本地商超主推/促销": 2
+      }
+    },
+    {
+      "category": "市政路桥与港口特种材料",
+      "count": 5,
+      "weighted_score": 33.9,
+      "dominant_signals": [
+        "政府招标",
+        "中标待采购"
+      ],
+      "signal_breakdown": {
+        "中标待采购": 2,
+        "政府招标": 3
+      }
+    },
+    {
+      "category": "给排水泵阀与卫浴",
+      "count": 5,
+      "weighted_score": 32.4,
+      "dominant_signals": [
+        "政府招标",
+        "中标待采购"
+      ],
+      "signal_breakdown": {
+        "政府招标": 4,
+        "中标待采购": 1
+      }
+    },
+    {
+      "category": "门窗玻璃与幕墙",
+      "count": 4,
+      "weighted_score": 31.5,
+      "dominant_signals": [
+        "政府招标",
+        "中标待采购"
+      ],
+      "signal_breakdown": {
+        "中标待采购": 1,
+        "政府招标": 3
+      }
+    },
+    {
+      "category": "屋面外墙与防水",
+      "count": 4,
+      "weighted_score": 27.0,
+      "dominant_signals": [
+        "政府招标",
+        "商业/私营项目"
+      ],
+      "signal_breakdown": {
+        "政府招标": 3,
+        "商业/私营项目": 1
+      }
+    },
+    {
+      "category": "暖通空调与机电",
+      "count": 4,
+      "weighted_score": 24.0,
+      "dominant_signals": [
+        "商业/私营项目",
+        "政府招标",
+        "中标待采购"
+      ],
+      "signal_breakdown": {
+        "政府招标": 1,
+        "中标待采购": 1,
+        "商业/私营项目": 2
+      }
+    },
+    {
+      "category": "建工五金与紧固件",
+      "count": 5,
+      "weighted_score": 23.1,
+      "dominant_signals": [
+        "政府招标",
+        "中标待采购",
+        "本地商超主推/促销"
+      ],
+      "signal_breakdown": {
+        "中标待采购": 1,
+        "政府招标": 3,
+        "本地商超主推/促销": 1
+      }
+    },
+    {
+      "category": "工程机械与施工设备",
+      "count": 2,
+      "weighted_score": 14.4,
+      "dominant_signals": [
+        "中标待采购"
+      ],
+      "signal_breakdown": {
+        "中标待采购": 2
+      }
+    },
+    {
+      "category": "施工工具与测绘仪器",
+      "count": 4,
+      "weighted_score": 12.9,
+      "dominant_signals": [
+        "政府招标",
+        "本地商超主推/促销"
+      ],
+      "signal_breakdown": {
+        "政府招标": 2,
+        "本地商超主推/促销": 2
+      }
+    }
+  ],
+  "explicit_products_pool": [
+    {
+      "product": "10mm白色PVC板 (10mm White PVC Board)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau上新10mm白色PVC饰面板",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid07UNFcUXrGLTZr4SpY1C3uLdHbFEAbgpuSqK7UKuCBZgS1pGRUdfzSVkstnuVpHvrl",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "12MWp光伏发电系统 (12MWp Solar PV Power Plant)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB 12MWp光伏与储能电站设计供货安装采购",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/solar-photo-voltaic-and-battery-energy-storage-system-project",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "电气照明与新能源",
+            "主体结构与钢材"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "8位防浪涌电源插线板 (Honeywell 8-Outlet Surge Protector Strip)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "M&C主推Honeywell 8位插排售49.99",
+          "url": "https://www.facebook.com/mandchomedepot/posts/pfbid0ZL3KikC8UUaQCk1Kk8G59EwkjWBCZLoqdMdSy9ad8nAoyDnsRkFZ2bMfkDXWGRpJl",
+          "budget_or_value": "$49.99 (XCD)",
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "GIS测绘与勘测仪器 (GIS Mapping and Survey Equipment)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB国土规划项目采购GIS测绘与勘测仪器",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/development-climate-resilient-integrated-national-land-use-plan-technical-assistance-project",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "充电便携工作灯 (Rechargeable Work Lights)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau圣诞档主推电钻工具箱及测量仪",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid02usCD4nYivp3WWwhqvi6kE7bac1ZwZocy7tbhFLFvCDLJ6Fhsszras7zqy6cibtK3l",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "施工工具与测绘仪器",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "卷尺与水平尺 (Measuring Tapes & Spirit Levels)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau圣诞档主推电钻工具箱及测量仪",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid02usCD4nYivp3WWwhqvi6kE7bac1ZwZocy7tbhFLFvCDLJ6Fhsszras7zqy6cibtK3l",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "施工工具与测绘仪器",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "手工具与螺丝刀套装 (Toolkits & Screwdriver Sets)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau圣诞档主推电钻工具箱及测量仪",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid02usCD4nYivp3WWwhqvi6kE7bac1ZwZocy7tbhFLFvCDLJ6Fhsszras7zqy6cibtK3l",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "施工工具与测绘仪器",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "无绳电钻 (Cordless Drill)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau圣诞档主推电钻工具箱及测量仪",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid02usCD4nYivp3WWwhqvi6kE7bac1ZwZocy7tbhFLFvCDLJ6Fhsszras7zqy6cibtK3l",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "施工工具与测绘仪器",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "机场太阳能充电站 (HIA Solar Charging Station)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "SLASPA推进希瓦诺拉机场招标及4号泊位改造",
+          "url": "https://www.slaspa.com/",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "门窗玻璃与幕墙"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "电池储能系统 (Battery Energy Storage System, BESS)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB 12MWp光伏与储能电站设计供货安装采购",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/solar-photo-voltaic-and-battery-energy-storage-system-project",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "电气照明与新能源",
+            "主体结构与钢材"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "雨水收集储水箱 (Water Tanks for Rain Water Harvesting)",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚农业部公开招标采购雨水收集储水箱",
+          "url": "https://supplier.in-tend.co.uk/goslprocurement/tenders/current",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "inferred_import_products_pool": [
+    {
+      "product": "316不锈钢海工紧固件与耐腐蚀钢构件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "苏弗里耶港口重建：主码头12月7日起封闭修复",
+          "url": "https://infrastructure.govt.lc/news/soufriere-port-redevelopment-project-advances-with-rehabilitation-of-main-jetty",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "主体结构与钢材",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "HDPE/PVC 市政供水管材与管件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB巴哈马供水改善二期多岛管网工程预告",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/bahamas-water-supply-improvement-project-phase-ii",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "市政路桥与港口特种材料"
+          ],
+          "import_dependency": "High",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "product": "HDPE/球墨铸铁输水管材与管件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热勘探供水系统工程中标145万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-water-supply-system",
+          "budget_or_value": "XCD 1,448,129.10",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "PVC/HDPE 输水管材管件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚农业部公开招标采购雨水收集储水箱",
+          "url": "https://supplier.in-tend.co.uk/goslprocurement/tenders/current",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "PVC板专用粘合剂与收边条",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau上新10mm白色PVC饰面板",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid07UNFcUXrGLTZr4SpY1C3uLdHbFEAbgpuSqK7UKuCBZgS1pGRUdfzSVkstnuVpHvrl",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "RTK/全站仪激光测绘配件与三脚架",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB国土规划项目采购GIS测绘与勘测仪器",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/development-climate-resilient-integrated-national-land-use-plan-technical-assistance-project",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "办公吊顶、地板、隔断及节能LED面板灯",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚投资局推进安斯拉雷BPO商业楼与球场翻新",
+          "url": "https://investstlucia.com/invest-saint-lucia-announces-plans-for-bpo-centre-in-anse-la-raye/",
+          "budget_or_value": null,
+          "demand_signal_type": "商业/私营项目",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "办公楼瓷砖吊顶与室内照明灯具",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CIE签约4487万东加元苏弗里耶行政大楼项目",
+          "url": "https://infrastructure.govt.lc/news/government-fulfils-budget-commitment-with-signing-of-ec-44-87-million-soufri-re-administrative-building-agreement",
+          "budget_or_value": "EC$44.87 million",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "主体结构与钢材",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "卫浴洁具及家用电动工具",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "M&C建材超市延长全场75折大促至13日",
+          "url": "https://www.facebook.com/mandchomedepot/posts/pfbid02zNeFVyPBSksfcovLKYHRP8KY1t6uB3UpLp57RogDVmt9tKxQDe72k3Ld1UrQFUuKl",
+          "budget_or_value": "25% OFF Storewide",
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "建工五金与紧固件",
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "商业餐饮空间装饰照明与吊顶",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "ZanziBar在罗德尼湾扩建二店将开业",
+          "url": "https://www.facebook.com/reel/1187784880450705/",
+          "budget_or_value": null,
+          "demand_signal_type": "商业/私营项目",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "暖通空调与机电"
+          ],
+          "import_dependency": "High",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "product": "商用中央空调与电梯机电设备",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CIE签约4487万东加元苏弗里耶行政大楼项目",
+          "url": "https://infrastructure.govt.lc/news/government-fulfils-budget-commitment-with-signing-of-ec-44-87-million-soufri-re-administrative-building-agreement",
+          "budget_or_value": "EC$44.87 million",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "主体结构与钢材",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "商用分体空调与厨卫设备",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "ZanziBar在罗德尼湾扩建二店将开业",
+          "url": "https://www.facebook.com/reel/1187784880450705/",
+          "budget_or_value": null,
+          "demand_signal_type": "商业/私营项目",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "暖通空调与机电"
+          ],
+          "import_dependency": "High",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "product": "商用多联机空调与办公楼新风管道",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚投资局推进安斯拉雷BPO商业楼与球场翻新",
+          "url": "https://investstlucia.com/invest-saint-lucia-announces-plans-for-bpo-centre-in-anse-la-raye/",
+          "budget_or_value": null,
+          "demand_signal_type": "商业/私营项目",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "土工布、土工格栅与边坡支护材料",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热井场与仓储区中标1030万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-the-well-pad-and-storage-area",
+          "budget_or_value": "XCD 10,299,127.72",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "主体结构与钢材",
+            "市政路桥与港口特种材料",
+            "工程机械与施工设备"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "大跨度防腐钢结构看台",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚官方表态水上运动中心力争2028年建成",
+          "url": "https://stluciatimes.com/186628/2026/12/sink-or-swim-aquatics-centre-coming-by-2028-says-casimir/",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "主体结构与钢材",
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "product": "学校专用铝合金门窗与无障碍卫浴洁具",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB资助圣卢西亚两所学校新建扩建设计监理招标",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-7",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "主体结构与钢材",
+            "屋面外墙与防水",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "安防照明灯具与弱电布线管材",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "台湾向圣卢西亚拨款含50万东加元校园安防升级",
+          "url": "https://stluciatimes.com/186484/2026/12/taiwan-gives-saint-lucia-2-5-million-for-tourism-safer-schools-and-businesses/",
+          "budget_or_value": "EC$500,000 (school security portion)",
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "建工五金与紧固件",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "product": "实训车间工业配电与防尘照明系统",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚PERT职教实训设施升级设计监理招标",
+          "url": "https://oecs.int/en/work-with-us/procurements/current-tenders?start=0",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "电气照明与新能源",
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "家装涂料与五金配件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "M&C建材超市延长全场75折大促至13日",
+          "url": "https://www.facebook.com/mandchomedepot/posts/pfbid02zNeFVyPBSksfcovLKYHRP8KY1t6uB3UpLp57RogDVmt9tKxQDe72k3Ld1UrQFUuKl",
+          "budget_or_value": "25% OFF Storewide",
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "建工五金与紧固件",
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "工业地坪涂料与隔断装修材料",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚PERT职教实训设施升级设计监理招标",
+          "url": "https://oecs.int/en/work-with-us/procurements/current-tenders?start=0",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "电气照明与新能源",
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "工业配电柜与高棚 LED 照明",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚投资局签地协议支持Tolyn制造厂扩建",
+          "url": "https://investstlucia.com/invest-saint-lucia-supports-tolyn-manufacturers-ltd-expansion-through-land-agreement/",
+          "budget_or_value": null,
+          "demand_signal_type": "商业/私营项目",
+          "standard_categories": [
+            "主体结构与钢材",
+            "屋面外墙与防水",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "product": "市政闸阀、消火栓与加压泵站设备",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB巴哈马供水改善二期多岛管网工程预告",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/bahamas-water-supply-improvement-project-phase-ii",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "市政路桥与港口特种材料"
+          ],
+          "import_dependency": "High",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "product": "并网逆变器、升压变压器与高压电缆",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB 12MWp光伏与储能电站设计供货安装采购",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/solar-photo-voltaic-and-battery-energy-storage-system-project",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "电气照明与新能源",
+            "主体结构与钢材"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "建筑钢筋、型钢及抗风围护建材",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚国家政府数据中心大楼国际施工招标",
+          "url": "https://www.govt.lc/tenders/request-for-bids--construction-of-the-national-government-data-centre-building",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "暖通空调与机电",
+            "屋面外墙与防水"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "建筑钢筋、模板脚手架及紧固件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CIE签约4487万东加元苏弗里耶行政大楼项目",
+          "url": "https://infrastructure.govt.lc/news/government-fulfils-budget-commitment-with-signing-of-ec-44-87-million-soufri-re-administrative-building-agreement",
+          "budget_or_value": "EC$44.87 million",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "主体结构与钢材",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "建筑钢筋、混凝土外加剂及土方机械耗材",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热井场与仓储区中标1030万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-the-well-pad-and-storage-area",
+          "budget_or_value": "XCD 10,299,127.72",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "主体结构与钢材",
+            "市政路桥与港口特种材料",
+            "工程机械与施工设备"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "抗台风金属屋面板、天沟与防水系统",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB资助圣卢西亚两所学校新建扩建设计监理招标",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-7",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "主体结构与钢材",
+            "屋面外墙与防水",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "抗风加固彩钢屋面板与防台风高强紧固件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB圣卢西亚7所小学气候韧性改造设计监理招标",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-8",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "屋面外墙与防水",
+            "门窗玻璃与幕墙",
+            "给排水泵阀与卫浴",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "抗飓风铝合金门窗与玻璃幕墙",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CIE签约4487万东加元苏弗里耶行政大楼项目",
+          "url": "https://infrastructure.govt.lc/news/government-fulfils-budget-commitment-with-signing-of-ec-44-87-million-soufri-re-administrative-building-agreement",
+          "budget_or_value": "EC$44.87 million",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "主体结构与钢材",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "教室吊顶、照明灯具及建筑钢筋",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB资助圣卢西亚两所学校新建扩建设计监理招标",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-7",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "主体结构与钢材",
+            "屋面外墙与防水",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "机场高杆照明灯具、光伏充电设施与助航电气",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "SLASPA推进希瓦诺拉机场招标及4号泊位改造",
+          "url": "https://www.slaspa.com/",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "门窗玻璃与幕墙"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "校园金属围栏丝网与安全门锁五金",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "台湾向圣卢西亚拨款含50万东加元校园安防升级",
+          "url": "https://stluciatimes.com/186484/2026/12/taiwan-gives-saint-lucia-2-5-million-for-tourism-safer-schools-and-businesses/",
+          "budget_or_value": "EC$500,000 (school security portion)",
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "建工五金与紧固件",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "product": "校园雨水收集储水箱与排水管材",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB圣卢西亚7所小学气候韧性改造设计监理招标",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-8",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "屋面外墙与防水",
+            "门窗玻璃与幕墙",
+            "给排水泵阀与卫浴",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "泳池循环过滤水泵与水处理系统",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚官方表态水上运动中心力争2028年建成",
+          "url": "https://stluciatimes.com/186628/2026/12/sink-or-swim-aquatics-centre-coming-by-2028-says-casimir/",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "主体结构与钢材",
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "product": "热镀锌抗台风光伏支架与不锈钢紧固件",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB 12MWp光伏与储能电站设计供货安装采购",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/solar-photo-voltaic-and-battery-energy-storage-system-project",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "电气照明与新能源",
+            "主体结构与钢材"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "码头防撞橡胶护舷、系船柱与海工耐蚀钢筋",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "SLASPA推进希瓦诺拉机场招标及4号泊位改造",
+          "url": "https://www.slaspa.com/",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "门窗玻璃与幕墙"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "码头防撞橡胶护舷与系泊设施",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "苏弗里耶港口重建：主码头12月7日起封闭修复",
+          "url": "https://infrastructure.govt.lc/news/soufriere-port-redevelopment-project-advances-with-rehabilitation-of-main-jetty",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "主体结构与钢材",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "精密空调与商用暖通机组",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚国家政府数据中心大楼国际施工招标",
+          "url": "https://www.govt.lc/tenders/request-for-bids--construction-of-the-national-government-data-centre-building",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "暖通空调与机电",
+            "屋面外墙与防水"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "美标/英标防浪涌保护器与墙壁开关插座",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "M&C主推Honeywell 8位插排售49.99",
+          "url": "https://www.facebook.com/mandchomedepot/posts/pfbid0ZL3KikC8UUaQCk1Kk8G59EwkjWBCZLoqdMdSy9ad8nAoyDnsRkFZ2bMfkDXWGRpJl",
+          "budget_or_value": "$49.99 (XCD)",
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "职业技能培训用电动/手动及焊接工具",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚PERT职教实训设施升级设计监理招标",
+          "url": "https://oecs.int/en/work-with-us/procurements/current-tenders?start=0",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "电气照明与新能源",
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "航站楼大跨度钢结构网架与幕墙玻璃",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "SLASPA推进希瓦诺拉机场招标及4号泊位改造",
+          "url": "https://www.slaspa.com/",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "门窗玻璃与幕墙"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "路基护栏、标线材料与压实机械耗材",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热项目进场道路工程中标232万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice-construction-of-access-roads-to-project-sites",
+          "budget_or_value": "XCD 2,319,243.15",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "工程机械与施工设备"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "轻钢工业厂房结构与夹芯板屋面",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚投资局签地协议支持Tolyn制造厂扩建",
+          "url": "https://investstlucia.com/invest-saint-lucia-supports-tolyn-manufacturers-ltd-expansion-through-land-agreement/",
+          "budget_or_value": null,
+          "demand_signal_type": "商业/私营项目",
+          "standard_categories": [
+            "主体结构与钢材",
+            "屋面外墙与防水",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "product": "道路沥青、土工布及排水涵管",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热项目进场道路工程中标232万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice-construction-of-access-roads-to-project-sites",
+          "budget_or_value": "XCD 2,319,243.15",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "工程机械与施工设备"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "配套阀门、过滤装置与增压水泵",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚农业部公开招标采购雨水收集储水箱",
+          "url": "https://supplier.in-tend.co.uk/goslprocurement/tenders/current",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "配电开关插座与户外球场围网照明",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚投资局推进安斯拉雷BPO商业楼与球场翻新",
+          "url": "https://investstlucia.com/invest-saint-lucia-announces-plans-for-bpo-centre-in-anse-la-raye/",
+          "budget_or_value": null,
+          "demand_signal_type": "商业/私营项目",
+          "standard_categories": [
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "配电柜与大功率备用发电机",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚国家政府数据中心大楼国际施工招标",
+          "url": "https://www.govt.lc/tenders/request-for-bids--construction-of-the-national-government-data-centre-building",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "暖通空调与机电",
+            "屋面外墙与防水"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "重型钢结构仓储构件与工业围栏",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热井场与仓储区中标1030万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-the-well-pad-and-storage-area",
+          "budget_or_value": "XCD 10,299,127.72",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "主体结构与钢材",
+            "市政路桥与港口特种材料",
+            "工程机械与施工设备"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "野外勘测防护箱与便携电源",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB国土规划项目采购GIS测绘与勘测仪器",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/development-climate-resilient-integrated-national-land-use-plan-technical-assistance-project",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "施工工具与测绘仪器"
+          ],
+          "import_dependency": "High",
+          "score": 7
+        }
+      ]
+    },
+    {
+      "product": "锂电工具替换电池与钻头批头耗材",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau圣诞档主推电钻工具箱及测量仪",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid02usCD4nYivp3WWwhqvi6kE7bac1ZwZocy7tbhFLFvCDLJ6Fhsszras7zqy6cibtK3l",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "施工工具与测绘仪器",
+            "电气照明与新能源"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "防滑泳池专用瓷砖与特种防水涂料",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚官方表态水上运动中心力争2028年建成",
+          "url": "https://stluciatimes.com/186628/2026/12/sink-or-swim-aquatics-centre-coming-by-2028-says-casimir/",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "主体结构与钢材",
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 6
+        }
+      ]
+    },
+    {
+      "product": "防火门与机房防水防静电材料",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚国家政府数据中心大楼国际施工招标",
+          "url": "https://www.govt.lc/tenders/request-for-bids--construction-of-the-national-government-data-centre-building",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "主体结构与钢材",
+            "电气照明与新能源",
+            "暖通空调与机电",
+            "屋面外墙与防水"
+          ],
+          "import_dependency": "High",
+          "score": 10
+        }
+      ]
+    },
+    {
+      "product": "防腐法兰、螺栓紧固件及储水设施",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热勘探供水系统工程中标145万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-water-supply-system",
+          "budget_or_value": "XCD 1,448,129.10",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "防锈木工/板材自攻螺钉",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "Rayneau上新10mm白色PVC饰面板",
+          "url": "https://www.facebook.com/rayneaucip/posts/pfbid07UNFcUXrGLTZr4SpY1C3uLdHbFEAbgpuSqK7UKuCBZgS1pGRUdfzSVkstnuVpHvrl",
+          "budget_or_value": null,
+          "demand_signal_type": "本地商超主推/促销",
+          "standard_categories": [
+            "室内装饰与饰面"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "防风百叶窗、防火门及外墙防水涂料",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "CDB圣卢西亚7所小学气候韧性改造设计监理招标",
+          "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-8",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "屋面外墙与防水",
+            "门窗玻璃与幕墙",
+            "给排水泵阀与卫浴",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "product": "高压工业离心水泵与控制阀门",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "圣卢西亚地热勘探供水系统工程中标145万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-water-supply-system",
+          "budget_or_value": "XCD 1,448,129.10",
+          "demand_signal_type": "中标待采购",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 9
+        }
+      ]
+    },
+    {
+      "product": "高耐蚀海工防水修补砂浆与防腐涂料",
+      "count": 1,
+      "items": [
+        {
+          "title_zh": "苏弗里耶港口重建：主码头12月7日起封闭修复",
+          "url": "https://infrastructure.govt.lc/news/soufriere-port-redevelopment-project-advances-with-rehabilitation-of-main-jetty",
+          "budget_or_value": null,
+          "demand_signal_type": "政府招标",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "主体结构与钢材",
+            "建工五金与紧固件"
+          ],
+          "import_dependency": "High",
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "winning_contractors_pool": [
+    {
+      "contractor": "KEE-CHANONA LIMITED",
+      "award_count": 2,
+      "categories": [
+        "主体结构与钢材",
+        "工程机械与施工设备",
+        "市政路桥与港口特种材料",
+        "建工五金与紧固件",
+        "给排水泵阀与卫浴"
+      ],
+      "projects": [
+        {
+          "title_zh": "圣卢西亚地热井场与仓储区中标1030万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-the-well-pad-and-storage-area",
+          "budget_or_value": "XCD 10,299,127.72",
+          "standard_categories": [
+            "主体结构与钢材",
+            "市政路桥与港口特种材料",
+            "工程机械与施工设备"
+          ],
+          "inferred_import_products": [
+            "土工布、土工格栅与边坡支护材料",
+            "重型钢结构仓储构件与工业围栏",
+            "建筑钢筋、混凝土外加剂及土方机械耗材"
+          ]
+        },
+        {
+          "title_zh": "圣卢西亚地热勘探供水系统工程中标145万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-water-supply-system",
+          "budget_or_value": "XCD 1,448,129.10",
+          "standard_categories": [
+            "给排水泵阀与卫浴",
+            "建工五金与紧固件"
+          ],
+          "inferred_import_products": [
+            "HDPE/球墨铸铁输水管材与管件",
+            "高压工业离心水泵与控制阀门",
+            "防腐法兰、螺栓紧固件及储水设施"
+          ]
+        }
+      ]
+    },
+    {
+      "contractor": "Construction and Industrial Equipment (CIE) Limited",
+      "award_count": 1,
+      "categories": [
+        "主体结构与钢材",
+        "室内装饰与饰面",
+        "暖通空调与机电",
+        "电气照明与新能源",
+        "门窗玻璃与幕墙"
+      ],
+      "projects": [
+        {
+          "title_zh": "CIE签约4487万东加元苏弗里耶行政大楼项目",
+          "url": "https://infrastructure.govt.lc/news/government-fulfils-budget-commitment-with-signing-of-ec-44-87-million-soufri-re-administrative-building-agreement",
+          "budget_or_value": "EC$44.87 million",
+          "standard_categories": [
+            "主体结构与钢材",
+            "门窗玻璃与幕墙",
+            "室内装饰与饰面",
+            "暖通空调与机电",
+            "电气照明与新能源"
+          ],
+          "inferred_import_products": [
+            "抗飓风铝合金门窗与玻璃幕墙",
+            "商用中央空调与电梯机电设备",
+            "建筑钢筋、模板脚手架及紧固件",
+            "办公楼瓷砖吊顶与室内照明灯具"
+          ]
+        }
+      ]
+    },
+    {
+      "contractor": "Namalco Construction Services Limited",
+      "award_count": 1,
+      "categories": [
+        "工程机械与施工设备",
+        "市政路桥与港口特种材料"
+      ],
+      "projects": [
+        {
+          "title_zh": "圣卢西亚地热项目进场道路工程中标232万东加元",
+          "url": "https://www.govt.lc/tenders/contract-award-notice-construction-of-access-roads-to-project-sites",
+          "budget_or_value": "XCD 2,319,243.15",
+          "standard_categories": [
+            "市政路桥与港口特种材料",
+            "工程机械与施工设备"
+          ],
+          "inferred_import_products": [
+            "道路沥青、土工布及排水涵管",
+            "路基护栏、标线材料与压实机械耗材"
+          ]
+        }
+      ]
+    }
+  ],
+  "policy_and_logistics_pool": [
+    {
+      "title_zh": "圣卢西亚海关监测：17.4%报关单超72小时放行",
+      "source_name": "Saint Lucia Customs & Excise Department (customs.gov.lc)",
+      "url": "https://customs.gov.lc/",
+      "score": 9,
+      "summary_zh": "12月2至9日共放行2,415票报关单，58.2%在24小时内放行，17.4%（420票）查验放行超72小时。",
+      "market_insight": "年底旺季近两成货柜清关超 3 天，建工建材出口商需预留港口免堆期缓冲并提前备齐 HS2022 单证以防滞港费。"
+    },
+    {
+      "title_zh": "圣卢西亚海关11号通告：正式启用关税预裁定制度",
+      "source_name": "Saint Lucia Customs & Excise Department (customs.gov.lc)",
+      "url": "https://customs.gov.lc/news/832/news-and-updates-article-6",
+      "score": 8,
+      "summary_zh": "圣卢西亚海关正式启用预先裁定制度（Advance Ruling），允许进口商出货前确认税则归类与原产地待遇。",
+      "market_insight": "对多 SKU 复合建工建材、机电设备及工具整柜进口利好，提前锁定 HS2022 税率可避免到港估价争议和清关延误。"
+    },
+    {
+      "title_zh": "圣卢西亚标准局计量实验室获ISO 17025认证",
+      "source_name": "Saint Lucia Bureau of Standards (slbs.org)",
+      "url": "https://www.slbs.org/",
+      "score": 6,
+      "summary_zh": "SLBS计量实验室获ISO/IEC 17025:2017认证，并持续推行强制产品标准（SLNS）与标贴抽检。",
+      "market_insight": "出口圣卢西亚的建工电气、测绘计量器具及建材需提前核对 SLBS 强制认证与英文合规标签要求。"
+    },
+    {
+      "title_zh": "加勒比国家呼吁IMO海运减排谈判保障岛国运价公平",
+      "source_name": "St. Lucia Times",
+      "url": "https://stluciatimes.com/186677/2026/12/caribbean-pushes-for-fair-deal-in-global-shipping-emissions-talks/",
+      "score": 6,
+      "summary_zh": "加勒比代表团在IMO全球海运净零排放谈判中力争公平机制，防范海运碳税大幅推高岛国大宗物资进口海运费。",
+      "market_insight": "加勒比重货建材（钢材、瓷砖、管材）对海运附加费极其敏感，需持续跟踪 IMO 碳定价对到岸成本的中长期影响。"
+    },
+    {
+      "title_zh": "圣卢西亚标准局12月11及14日休假闭馆",
+      "source_name": "Facebook - SLBS",
+      "url": "https://www.facebook.com/slbsslu/posts/pfbid049PkCMv5qLnXoBTFb7FxzGRG3iMZFpNBz8KUYmtUiRjoo5WGq5J7hktS44Wm8qJCl",
+      "score": 6,
+      "summary_zh": "SLBS通告因内部活动与国庆日（National Day），12月11日与14日暂停对外办公，12月15日周二恢复。",
+      "market_insight": "叠加海关年底清关趋慢，涉及SLBS强制标准核验或标贴审查的建材货柜将顺延至12月15日后放行。"
+    },
+    {
+      "title_zh": "SLASPA发布港口滞留货物官方拍卖公报",
+      "source_name": "Facebook - SLASPA",
+      "url": "https://www.facebook.com/slaspaslu/posts/pfbid02MGsn6oqhnBKtpqzGvH25h9hGnPtpwuPeEut5mfaprr7UFS6YpALNDVdshSCKVbzCl",
+      "score": 6,
+      "summary_zh": "圣卢西亚海空港务局发布港口滞留未清关货物拍卖公报（Auction Gazette Notice），提示年底堆场清理。",
+      "market_insight": "年底港口堆场周转趋紧，出口建材至卡斯特里或维约堡港需盯紧收货人提单清关时效，避免滞港拍卖风险。"
+    }
+  ]
+}
