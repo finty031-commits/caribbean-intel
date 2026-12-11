@@ -15,7 +15,7 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
   - 每次执行完成后，必须自动将更新后的 `seen_history.json` 和当日 `data/YYYY-MM-DD.json` 存档提交（`git commit`）并推送（`git push`）回关联的远程 Git 仓库，确保下一次定时任务能够继承最新去重历史与数据沉淀。
 - **外部凭证与环境变量**：
   - `FEISHU_WEBHOOK_URL`（必填）：飞书群机器人 Webhook 地址；严禁在日志、终端或报告中打印明文。
-  - `APIFY_API_TOKEN`（社媒增强）：用于单数日调用 Apify 抓取 Facebook 公开主页与群组；若未配置或额度不足，自动降级跳过并在早报巡检备注中注明，严禁中断主流程或打印明文。
+  - `APIFY_API_TOKEN`（社媒增强）：用于单数日调用 Apify 抓取 7 个 Facebook 公开主页；若未配置或额度不足，自动降级跳过并在早报巡检备注中注明，严禁中断主流程或打印明文。
 - **持久化文件约定**：
   - `seen_history.json`（项目根目录）：JSON 数组，同时记录当次**保留**（`should_keep: true`）与**淘汰**（`should_keep: false`）的全部已扫描条目，防止后续每天重复评估同一批噪音。每条记录包含：`url`（标准化后的 URL：协议与域名小写、去除末尾 `/`、剔除 `utm_*`/`fbclid` 等追踪参数及 `#fragment`）、`url_hash`（标准化 URL 的 SHA-256 哈希）、`title_en`（原文英文标题）、`title_hash`（规范化原文英文标题的 SHA-256 哈希）、`kept`（布尔值 `true`/`false`）及 `seen_date`（`YYYY-MM-DD`）。
   - `data/YYYY-MM-DD.json`（项目 `data/` 目录）：按天保存阶段一输出的保留条目（`should_keep: true`）JSON 数组，用于后续按周/月汇总统计加勒比市场进口需求最高的建工品类。
@@ -54,30 +54,28 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 - 圣卢西亚政府 YouTube 频道：`https://www.youtube.com/feeds/videos.xml?channel_id=UC4al3A_gysYEIzAM1L2qZbg`（`source_type` 标为 `news` 或 `policy`）
 - 圣卢西亚政府 Bluesky 官方号：`https://bsky.app/profile/saintluciagov.bsky.social/rss`（`source_type` 标为 `social` 或 `policy`）
 - Rayneau 建材集团官方博客：`https://rayneau.blogspot.com/feeds/posts/default`（`source_type` 标为 `social`，用于捕捉本地龙头建材商主推品类与项目动态）
+  - **Blogger Atom 解析规范**：`rayneau.blogspot.com` 的 Atom Feed 中 `<title>` 字段为空，解析时**必须**取 `<link rel="alternate" type="text/html">` 的 `href` 作为文章链接，并对 `<content>` 去除 HTML 标签后提取首句作为英文标题（`title_en`），用于去重哈希与阶段一打分。
 
-### 4.2 搜索引擎侧翼采集：Facebook 与 LinkedIn 公开动态（每日执行）
-每日检索**最近 7 天**内收录的公开动态（鉴于搜索引擎收录社媒存在延迟，放宽至 7 天窗口并依靠 `seen_history.json` 自动去重，`source_type` 均标为 `social`）：
-- **Facebook 侧翼检索词**：
-  `site:facebook.com ("Saint Lucia" OR "Caribbean") ("tender" OR "construction" OR "hardware" OR "contractor" OR "building materials" OR "machinery" OR "tools" OR "Rayneau")`
-- **LinkedIn 公开动态侧翼检索词（2 条）**：
-  - `site:linkedin.com/posts ("Saint Lucia" OR "Caribbean") ("construction" OR "procurement" OR "project manager" OR "quantity surveyor" OR "tender" OR "building materials")`
-  - `site:linkedin.com/company ("SLASPA" OR "Invest Saint Lucia" OR "Rayneau" OR "M&C Home Depot" OR "Fresh Start Construction")`
-- 重点关注的本地机构与商家信号：Government of Saint Lucia (GIS)、SLASPA、Invest Saint Lucia、Saint Lucia Customs、Rayneau Construction、M&C Home Depot、Hardware Express、Fresh Start Construction 及本地建筑承包商动态。
+### 4.2 搜索引擎侧翼采集：社媒与行业公开动态（每日执行，不用 `site:` 语法）
+鉴于当前内置搜索接口会过滤 `site:facebook.com` 与 `site:linkedin.com` 语法，统一采用**不带 `site:` 前缀的泛关键词检索**（时间窗近 7 天，依靠 `seen_history.json` 自动去重，`source_type` 标为 `social` 或 `news`）：
+- **综合建工与龙头商家检索**：
+  `"Saint Lucia" construction OR procurement OR tender OR hardware "SLASPA" OR "Rayneau" OR "M&C Home Depot" OR "Invest Saint Lucia"`
+- **工程岗位、项目经理与材料采购检索**：
+  `"Saint Lucia" OR "OECS" "building materials" OR "quantity surveyor" OR "project manager" OR "contractor" construction OR tender`
+- **本地建材商超促销与地产开发检索**：
+  `"M&C Home Depot" OR "Rayneau" OR "Hardware Express" OR "Fresh Start Construction" "Saint Lucia" promotion OR hardware OR tools OR construction`
+- 重点关注的本地机构与商家信号：Government of Saint Lucia (GIS)、SLASPA、Invest Saint Lucia、Saint Lucia Customs、Rayneau Construction (RCIP)、M&C Home Depot、Hardware Express、Fresh Start Construction 及本地建筑承包商动态。
 
-### 4.3 Apify API 抓取 Facebook 公开主页与群组（读取环境变量 `APIFY_API_TOKEN`）
+### 4.3 Apify API 抓取 7 个 Facebook 公开主页（读取环境变量 `APIFY_API_TOKEN`）
 - **配额控制（隔日抓取）**：为控制在 Apify 免费 $5/月额度内，仅在**北京时间日期为单数日**（`day % 2 == 1`，或用户手动要求强制测试社媒时）调用 Apify；双数日自动跳过 Apify，并在早报巡检备注中标明“Apify 社媒抓取：双数日轮休”。
-- **公开主页抓取**：调用 `apify/facebook-posts-scraper` 同步接口（`POST https://api.apify.com/v2/acts/apify~facebook-posts-scraper/run-sync-get-dataset-items`，Header 使用 `Authorization: Bearer $APIFY_API_TOKEN`），传入以下 8 个 `startUrls`，设置 `resultsLimit: 3`（**严禁启用会额外收费的日期过滤参数**如 `onlyPostsNewerThan`，统一交由本地 `seen_history.json` 去重），提取帖文正文、发布时间和链接（`source_type` 标为 `social`）：
+- **公开主页抓取（精简 7 个已验证可用主页）**：调用 `apify/facebook-posts-scraper` 同步接口（`POST https://api.apify.com/v2/acts/apify~facebook-posts-scraper/run-sync-get-dataset-items`，Header 使用 `Authorization: Bearer $APIFY_API_TOKEN`），传入以下 7 个 `startUrls`，设置 `resultsLimit: 3`（**严禁启用会额外收费的日期过滤参数**如 `onlyPostsNewerThan`，统一交由本地 `seen_history.json` 去重），提取帖文正文、发布时间和链接（`source_type` 标为 `social`，官方闭馆/港口拍卖通告可标 `policy`）：
   1. `https://www.facebook.com/SaintLuciaGovernment`
   2. `https://www.facebook.com/slaspaslu`
   3. `https://www.facebook.com/investstlucia`
   4. `https://www.facebook.com/slbsslu`
   5. `https://www.facebook.com/commercesaintlucia`
-  6. `https://www.facebook.com/st.lucia.chamber`
-  7. `https://www.facebook.com/rayneaucip`
-  8. `https://www.facebook.com/mandchomedepot`
-- **公开群组抓取**：调用 `apify/facebook-groups-scraper` 同步接口（`POST https://api.apify.com/v2/acts/apify~facebook-groups-scraper/run-sync-get-dataset-items`），设置 `resultsLimit: 3`（同样不启用收费日期过滤参数），抓取：
-  1. `https://www.facebook.com/groups/688324532065871`
-  *（若该群组转为私密导致返回空或报错，自动捕获异常跳过并在早报备注中提醒，不得中断主流程）*
+  6. `https://www.facebook.com/rayneaucip`
+  7. `https://www.facebook.com/mandchomedepot`
 - **降级容错**：若环境变量 `APIFY_API_TOKEN` 未配置、余额不足或单次请求超时，记录到早报末尾巡检备注并自动降级继续执行其余模块，严禁中断日报推送。
 - 若后续环境中接入了专用订阅邮箱（如 CDB/In-tend/Chamber 通知邮件）或其他 RSS 订阅源，一并纳入每日输入源统一清洗。
 
@@ -249,9 +247,9 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 1. **读取去重历史**：读取项目根目录的 `seen_history.json`，加载全部历史已扫描记录（含 `kept: true` 与 `kept: false`）的标准化 `url` / `url_hash` 及原文英文标题 `title_hash` 集合；
 2. **分级采集与初筛前去重**：
    - 依次访问【一.1–3】中的全部招投标、政策港口及商会新闻站点；
-   - 解析【一.4.1】的 3 个免费原生 XML/Atom RSS 源（YouTube、Bluesky、Rayneau 博客），抓取近 72 小时条目；
-   - 执行【一.4.2】的 Facebook 与 LinkedIn 公开动态搜索引擎侧翼检索（最近 7 天窗口）；
-   - 按【一.4.3】配额策略判定：仅在**北京时间日期为单数日**（或用户手动要求强制测试社媒时）读取 `APIFY_API_TOKEN` 调用 Apify 抓取 8 个 Facebook 公开主页与 1 个公开群组（`resultsLimit: 3`，严禁启用收费日期过滤参数）；双数日自动跳过并在早报巡检备注注明“Apify 社媒抓取：双数日轮休”；若凭证缺失、余额不足、群组转私密或超时，自动降级跳过并记录备注；
+   - 解析【一.4.1】的 3 个免费原生 XML/Atom RSS 源（YouTube、Bluesky、Rayneau 博客），抓取近 72 小时条目（解析 `rayneau.blogspot.com` 时必须取 `<link rel="alternate" type="text/html">` 为链接并从 `<content>` 首句提取英文标题）；
+   - 执行【一.4.2】的不带 `site:` 前缀的泛关键词社媒与行业侧翼检索（最近 7 天窗口）；
+   - 按【一.4.3】配额策略判定：仅在**北京时间日期为单数日**（或用户手动要求强制测试社媒时）读取 `APIFY_API_TOKEN` 调用 Apify 抓取 7 个已验证的 Facebook 公开主页（`resultsLimit: 3`，严禁启用收费日期过滤参数）；双数日自动跳过并在早报巡检备注注明“Apify 社媒抓取：双数日轮休”；若凭证缺失、余额不足或超时，自动降级跳过并记录备注；
    - 对每条抓到的原始信息，先计算标准化 URL（协议/域名小写、去末尾 `/`、剔除追踪参数与 `#fragment`）的 `url_hash` 及原文英文标题（去首尾空格、转小写、合并多余空白）的 `title_hash`，凡已存在于 `seen_history.json` 的一律在进入阶段一前直接跳过（单个站点若超时或报错则跳过，记录异常源名称并在早报或心跳卡片末尾注明，不得中断整体流程）；
 3. **阶段一初筛与归档**：将去重后的新增原始条目按每批不超过 10 条、严格遵循【二】的规则逐批打分和结构化提取，把保留（`should_keep: true`）的 JSON 结果按天写入 `data/YYYY-MM-DD.json`（若当日无保留条目则写入空数组 `[]`）；
 4. **阶段二早报生成或“零新增”心跳推送**：
