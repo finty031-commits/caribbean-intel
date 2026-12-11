@@ -701,5 +701,220 @@
     "summary_zh": "圣卢西亚政府获250万东加元双边赠款，其中50万东加元专项用于提升公立学校校园安全设施。",
     "market_insight": "中小额校园安防拨款常快速转化为金属围网、门禁五金及户外泛光照明等标准建工品采购。",
     "requires_manual_download": false
+  },
+  {
+    "item_id": "rayneau-rcip-10mm-white-pvc-board-20261210",
+    "source_name": "Facebook - Rayneau (RCIP) / Rayneau Blog RSS",
+    "source_type": "social",
+    "demand_signal_type": "本地商超主推/促销",
+    "url": "https://www.facebook.com/rayneaucip/posts/pfbid07UNFcUXrGLTZr4SpY1C3uLdHbFEAbgpuSqK7UKuCBZgS1pGRUdfzSVkstnuVpHvrl",
+    "title_zh": "Rayneau上新10mm白色PVC饰面板",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "室内装饰与饰面"
+    ],
+    "explicit_products": [
+      "10mm白色PVC板 (10mm White PVC Board)"
+    ],
+    "inferred_import_products": [
+      "PVC板专用粘合剂与收边条",
+      "防锈木工/板材自攻螺钉"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Rayneau Construction & Industrial Products Ltd. (RCIP)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚龙头建材商RCIP官方宣布新到货10mm厚白色PVC板，主打防潮易加工，面向室内装修、橱柜与广告制作。",
+    "market_insight": "岛国高温高湿环境催生防潮PVC发泡板替代传统木板需求，10mm常规厚板成龙头建材商最新主推进口单品。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "rayneau-rcip-christmas-tools-promo-20261211",
+    "source_name": "Facebook - Rayneau (RCIP) / Rayneau Blog RSS",
+    "source_type": "social",
+    "demand_signal_type": "本地商超主推/促销",
+    "url": "https://www.facebook.com/rayneaucip/posts/pfbid02usCD4nYivp3WWwhqvi6kE7bac1ZwZocy7tbhFLFvCDLJ6Fhsszras7zqy6cibtK3l",
+    "title_zh": "Rayneau圣诞档主推电钻工具箱及测量仪",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "施工工具与测绘仪器",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [
+      "无绳电钻 (Cordless Drill)",
+      "手工具与螺丝刀套装 (Toolkits & Screwdriver Sets)",
+      "卷尺与水平尺 (Measuring Tapes & Spirit Levels)",
+      "充电便携工作灯 (Rechargeable Work Lights)"
+    ],
+    "inferred_import_products": [
+      "锂电工具替换电池与钻头批头耗材"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Rayneau Construction & Industrial Products Ltd. (RCIP)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "RCIP在Facebook及博客同步开展12月促销，重点推销无绳电钻、工具箱、水平尺、卷尺及防停电充电工作灯。",
+    "market_insight": "年底装修与DIY旺季带动中小功率锂电工具、测量尺具及应急照明灯具走量，完全依赖海外进口补货。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "mandchomedepot-25pct-off-storewide-20261210",
+    "source_name": "Facebook - M&C Home Depot",
+    "source_type": "social",
+    "demand_signal_type": "本地商超主推/促销",
+    "url": "https://www.facebook.com/mandchomedepot/posts/pfbid02zNeFVyPBSksfcovLKYHRP8KY1t6uB3UpLp57RogDVmt9tKxQDe72k3Ld1UrQFUuKl",
+    "title_zh": "M&C建材超市延长全场75折大促至13日",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "室内装饰与饰面",
+      "建工五金与紧固件",
+      "施工工具与测绘仪器"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "家装涂料与五金配件",
+      "卫浴洁具及家用电动工具"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "M&C Home Depot / Sunbilt",
+      "winning_contractor": null,
+      "budget_or_value": "25% OFF Storewide",
+      "deadline": "2026-12-13"
+    },
+    "summary_zh": "圣卢西亚大型建材连锁M&C Home Depot与Sunbilt宣布全场75折促销延长至12月13日，冲刺节前家装出货。",
+    "market_insight": "本地头部建材零售商节前大力度去库促销，预示2027年1月后将进入新一轮建材五金补货采购周期。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "mandchomedepot-honeywell-surge-strip-20261210",
+    "source_name": "Facebook - M&C Home Depot",
+    "source_type": "social",
+    "demand_signal_type": "本地商超主推/促销",
+    "url": "https://www.facebook.com/mandchomedepot/posts/pfbid0ZL3KikC8UUaQCk1Kk8G59EwkjWBCZLoqdMdSy9ad8nAoyDnsRkFZ2bMfkDXWGRpJl",
+    "title_zh": "M&C主推Honeywell 8位插排售49.99",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "电气照明与新能源"
+    ],
+    "explicit_products": [
+      "8位防浪涌电源插线板 (Honeywell 8-Outlet Surge Protector Strip)"
+    ],
+    "inferred_import_products": [
+      "美标/英标防浪涌保护器与墙壁开关插座"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "M&C Home Depot",
+      "winning_contractor": null,
+      "budget_or_value": "$49.99 (XCD)",
+      "deadline": null
+    },
+    "summary_zh": "M&C Home Depot发布用电安全提示并主推Honeywell 8位防浪涌插线板，零售标价49.99东加元。",
+    "market_insight": "暴露本地电气辅材终端零售价带（约合18.5美元/件），海岛电网波动使防浪涌保护类电工产品具备稳定刚需。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "slbs-office-closure-dec11-14-20261210",
+    "source_name": "Facebook - SLBS",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://www.facebook.com/slbsslu/posts/pfbid049PkCMv5qLnXoBTFb7FxzGRG3iMZFpNBz8KUYmtUiRjoo5WGq5J7hktS44Wm8qJCl",
+    "title_zh": "圣卢西亚标准局12月11及14日休假闭馆",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Bureau of Standards (SLBS)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2026-12-15"
+    },
+    "summary_zh": "SLBS通告因内部活动与国庆日（National Day），12月11日与14日暂停对外办公，12月15日周二恢复。",
+    "market_insight": "叠加海关年底清关趋慢，涉及SLBS强制标准核验或标贴审查的建材货柜将顺延至12月15日后放行。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "slaspa-auction-gazette-notice-20261209",
+    "source_name": "Facebook - SLASPA",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://www.facebook.com/slaspaslu/posts/pfbid02MGsn6oqhnBKtpqzGvH25h9hGnPtpwuPeEut5mfaprr7UFS6YpALNDVdshSCKVbzCl",
+    "title_zh": "SLASPA发布港口滞留货物官方拍卖公报",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Air and Sea Ports Authority (SLASPA)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚海空港务局发布港口滞留未清关货物拍卖公报（Auction Gazette Notice），提示年底堆场清理。",
+    "market_insight": "年底港口堆场周转趋紧，出口建材至卡斯特里或维约堡港需盯紧收货人提单清关时效，避免滞港拍卖风险。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "investstlucia-zanzibar-rodney-bay-expansion-20261202",
+    "source_name": "Facebook - Invest Saint Lucia",
+    "source_type": "social",
+    "demand_signal_type": "商业/私营项目",
+    "url": "https://www.facebook.com/reel/1187784880450705/",
+    "title_zh": "ZanziBar在罗德尼湾扩建二店将开业",
+    "score": 5,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "室内装饰与饰面",
+      "暖通空调与机电"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "商业餐饮空间装饰照明与吊顶",
+      "商用分体空调与厨卫设备"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "Invest Saint Lucia / ZanziBar St. Lucia",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚投资局披露ZanziBar将于12月中旬在罗德尼湾开设二店，配置VIP区、烘焙房与儿童区，反映商装活跃。",
+    "market_insight": "罗德尼湾商业餐饮连锁扩张持续释放中小型商业空间精装、照明及商用制冷机电需求。",
+    "requires_manual_download": false
   }
 ]
