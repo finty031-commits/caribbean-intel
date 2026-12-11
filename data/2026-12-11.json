@@ -1,0 +1,705 @@
+[
+  {
+    "item_id": "govt-lc-rfb-national-data-centre-20261201",
+    "source_name": "Govt.lc Tenders / GOSL e-GP (In-tend)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.govt.lc/tenders/request-for-bids--construction-of-the-national-government-data-centre-building",
+    "title_zh": "圣卢西亚国家政府数据中心大楼国际施工招标",
+    "score": 10,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "电气照明与新能源",
+      "暖通空调与机电",
+      "屋面外墙与防水"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "精密空调与商用暖通机组",
+      "配电柜与大功率备用发电机",
+      "建筑钢筋、型钢及抗风围护建材",
+      "防火门与机房防水防静电材料"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Ministry of Public Service, Transport, Information and Utilities Regulation (World Bank Financed)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-06"
+    },
+    "summary_zh": "世行资助加勒比数字化转型项目，公开国际招标建设圣卢西亚国家政府数据中心大楼，须经e-GP门户电子投标。",
+    "market_insight": "数据中心对 50Hz 高可靠供配电、精密 HVAC、抗飓风围护结构及防火机电系统高度依赖海外进口。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "infra-govt-lc-soufriere-admin-building-bolt-20261130",
+    "source_name": "Ministry of Infrastructure / St. Lucia Times",
+    "source_type": "news",
+    "demand_signal_type": "中标待采购",
+    "url": "https://infrastructure.govt.lc/news/government-fulfils-budget-commitment-with-signing-of-ec-44-87-million-soufri-re-administrative-building-agreement",
+    "title_zh": "CIE签约4487万东加元苏弗里耶行政大楼项目",
+    "score": 10,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "门窗玻璃与幕墙",
+      "室内装饰与饰面",
+      "暖通空调与机电",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "抗飓风铝合金门窗与玻璃幕墙",
+      "商用中央空调与电梯机电设备",
+      "建筑钢筋、模板脚手架及紧固件",
+      "办公楼瓷砖吊顶与室内照明灯具"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Government of Saint Lucia",
+      "winning_contractor": "Construction and Industrial Equipment (CIE) Limited",
+      "budget_or_value": "EC$44.87 million",
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚政府与Rayneau旗下CIE签署12年BOLT协议，本财年动工建约2.89万平方英尺苏弗里耶行政楼。",
+    "market_insight": "本土龙头总包 CIE（Rayneau 集团）刚落地大额房建合同，即将释放全品类主体、机电与精装进口采购需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "intend-gosl-water-tanks-rainwater-20270106",
+    "source_name": "GOSL e-GP Portal (In-tend)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://supplier.in-tend.co.uk/goslprocurement/tenders/current",
+    "title_zh": "圣卢西亚农业部公开招标采购雨水收集储水箱",
+    "score": 9,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "给排水泵阀与卫浴"
+    ],
+    "explicit_products": [
+      "雨水收集储水箱 (Water Tanks for Rain Water Harvesting)"
+    ],
+    "inferred_import_products": [
+      "PVC/HDPE 输水管材管件",
+      "配套阀门、过滤装置与增压水泵"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Department of Agriculture, Fisheries and Food Security (Saint Lucia)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-06"
+    },
+    "summary_zh": "圣卢西亚农业气候韧性项目通过In-tend门户公开招标批量采购雨水收集储水箱，2027年1月6日截标。",
+    "market_insight": "明示货物直采储水箱，叠加厄尔尼诺旱季预警，加勒比岛国储水箱及配套给排水管件进口需求持续走强。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "govt-lc-award-resdp-well-pad-lot2-20261027",
+    "source_name": "Govt.lc Tenders",
+    "source_type": "tender",
+    "demand_signal_type": "中标待采购",
+    "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-the-well-pad-and-storage-area",
+    "title_zh": "圣卢西亚地热井场与仓储区中标1030万东加元",
+    "score": 9,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "市政路桥与港口特种材料",
+      "工程机械与施工设备"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "土工布、土工格栅与边坡支护材料",
+      "重型钢结构仓储构件与工业围栏",
+      "建筑钢筋、混凝土外加剂及土方机械耗材"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Department of Infrastructure, Ports and Transport (World Bank RESDP P161316)",
+      "winning_contractor": "KEE-CHANONA LIMITED",
+      "budget_or_value": "XCD 10,299,127.72",
+      "deadline": null
+    },
+    "summary_zh": "世行可再生能源项目地热井场及仓储区工程（工期7个月）由特多承包商KEE-CHANONA中标，现处施工采购期。",
+    "market_insight": "特多总包承接千万东加元级重型土建与仓储工程，工期紧（7 个月），急需重型钢材、土工材料与机械易损件。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "govt-lc-award-resdp-water-supply-lot3-20261027",
+    "source_name": "Govt.lc Tenders",
+    "source_type": "tender",
+    "demand_signal_type": "中标待采购",
+    "url": "https://www.govt.lc/tenders/contract-award-notice--construction-of-water-supply-system",
+    "title_zh": "圣卢西亚地热勘探供水系统工程中标145万东加元",
+    "score": 9,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "给排水泵阀与卫浴",
+      "建工五金与紧固件"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "HDPE/球墨铸铁输水管材与管件",
+      "高压工业离心水泵与控制阀门",
+      "防腐法兰、螺栓紧固件及储水设施"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Department of Infrastructure, Ports and Transport (World Bank RESDP P161316)",
+      "winning_contractor": "KEE-CHANONA LIMITED",
+      "budget_or_value": "XCD 1,448,129.10",
+      "deadline": null
+    },
+    "summary_zh": "世行RESDP地热钻探供水系统工程（Lot3，工期7个月）由KEE-CHANONA中标，合同额144.8万东加元。",
+    "market_insight": "与 Lot 2 同由 KEE-CHANONA 承建，工业供水系统高度依赖进口管材管件、高压水泵及耐腐蚀工业阀门。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "cdb-12mwp-solar-pv-bess-2026",
+    "source_name": "CDB Procurement Notices (caribank.org)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/solar-photo-voltaic-and-battery-energy-storage-system-project",
+    "title_zh": "CDB 12MWp光伏与储能电站设计供货安装采购",
+    "score": 9,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "电气照明与新能源",
+      "主体结构与钢材"
+    ],
+    "explicit_products": [
+      "12MWp光伏发电系统 (12MWp Solar PV Power Plant)",
+      "电池储能系统 (Battery Energy Storage System, BESS)"
+    ],
+    "inferred_import_products": [
+      "热镀锌抗台风光伏支架与不锈钢紧固件",
+      "并网逆变器、升压变压器与高压电缆"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Caribbean Development Bank (CDB)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "加勒比开发银行公布12MWp光伏与电池储能电站（BESS）设计供货安装采购，采购窗口延续至2026年12月。",
+    "market_insight": "区域大型光储电站几乎 100% 依赖进口光伏组件、储能柜、升压配电设备及耐盐雾抗风支架。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "slaspa-hia-berth4-upgrades-2026",
+    "source_name": "SLASPA (slaspa.com)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.slaspa.com/",
+    "title_zh": "SLASPA推进希瓦诺拉机场招标及4号泊位改造",
+    "score": 9,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "主体结构与钢材",
+      "电气照明与新能源",
+      "门窗玻璃与幕墙"
+    ],
+    "explicit_products": [
+      "机场太阳能充电站 (HIA Solar Charging Station)"
+    ],
+    "inferred_import_products": [
+      "码头防撞橡胶护舷、系船柱与海工耐蚀钢筋",
+      "航站楼大跨度钢结构网架与幕墙玻璃",
+      "机场高杆照明灯具、光伏充电设施与助航电气"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Air and Sea Ports Authority (SLASPA)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "SLASPA公布希瓦诺拉机场（27.4万平方英尺新航站楼、塔台动工及招标）与卡斯特里港4号泊位修复签约进展。",
+    "market_insight": "国家级海空港超级基建持续推进，拉动海工特种材料、钢结构幕墙、机场暖通机电及太阳能设施长期进口需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "customs-gov-lc-clearance-time-20261209",
+    "source_name": "Saint Lucia Customs & Excise Department (customs.gov.lc)",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://customs.gov.lc/",
+    "title_zh": "圣卢西亚海关监测：17.4%报关单超72小时放行",
+    "score": 9,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Customs & Excise Department",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "12月2至9日共放行2,415票报关单，58.2%在24小时内放行，17.4%（420票）查验放行超72小时。",
+    "market_insight": "年底旺季近两成货柜清关超 3 天，建工建材出口商需预留港口免堆期缓冲并提前备齐 HS2022 单证以防滞港费。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "govt-lc-award-resdp-access-roads-lot1-20261026",
+    "source_name": "Govt.lc Tenders",
+    "source_type": "tender",
+    "demand_signal_type": "中标待采购",
+    "url": "https://www.govt.lc/tenders/contract-award-notice-construction-of-access-roads-to-project-sites",
+    "title_zh": "圣卢西亚地热项目进场道路工程中标232万东加元",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "工程机械与施工设备"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "道路沥青、土工布及排水涵管",
+      "路基护栏、标线材料与压实机械耗材"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Department of Infrastructure, Ports and Transport (World Bank RESDP P161316)",
+      "winning_contractor": "Namalco Construction Services Limited",
+      "budget_or_value": "XCD 2,319,243.15",
+      "deadline": null
+    },
+    "summary_zh": "世行RESDP地热项目进场道路施工（Lot1，工期7个月）由特多承包商Namalco中标，合同额231.9万东加元。",
+    "market_insight": "山地进场道路施工对排水涵管、土工合成材料、沥青及边坡防护件存在直接进口补货需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "infra-govt-lc-soufriere-main-jetty-20261207",
+    "source_name": "Ministry of Infrastructure (infrastructure.govt.lc)",
+    "source_type": "news",
+    "demand_signal_type": "政府招标",
+    "url": "https://infrastructure.govt.lc/news/soufriere-port-redevelopment-project-advances-with-rehabilitation-of-main-jetty",
+    "title_zh": "苏弗里耶港口重建：主码头12月7日起封闭修复",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "主体结构与钢材",
+      "建工五金与紧固件"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "码头防撞橡胶护舷与系泊设施",
+      "316不锈钢海工紧固件与耐腐蚀钢构件",
+      "高耐蚀海工防水修补砂浆与防腐涂料"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Government of Saint Lucia / Soufriere Regional Development Foundation (SRDF)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "作为苏弗里耶港口重建一部分，主码头已于12月7日起全面封闭实施结构修复，船只改道L形码头和木栈道。",
+    "market_insight": "涉海码头修复作业对高耐盐雾紧固件、防腐涂层及码头防撞护舷等海工特种建材存在刚性进口需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "cdb-oecs-pert-cs03-sen-schools-20261211",
+    "source_name": "CDB Procurement Notices / OECS Commission",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-7",
+    "title_zh": "CDB资助圣卢西亚两所学校新建扩建设计监理招标",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "屋面外墙与防水",
+      "门窗玻璃与幕墙",
+      "室内装饰与饰面"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "抗台风金属屋面板、天沟与防水系统",
+      "学校专用铝合金门窗与无障碍卫浴洁具",
+      "教室吊顶、照明灯具及建筑钢筋"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Ministry of Education, Youth Development, Sports and Digital Transformation (CDB PERT Project)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2026-12-11"
+    },
+    "summary_zh": "CDB贷款PERT项目招标新建维约堡特教学校及扩建苏弗里耶中学设计监理，主体施工预计2027年Q2启动。",
+    "market_insight": "锁定 2027 年 Q2 开工的 CDB 资金公建房建管线，后续总包将集中采购抗飓风屋面、门窗、电气与无障碍卫浴。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "cdb-tendersinfo-pert-cs03-cr-7schools-20261211",
+    "source_name": "CDB Procurement Notices / TendersInfo",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/programme-education-realignment-and-transformation-pert-project-8",
+    "title_zh": "CDB圣卢西亚7所小学气候韧性改造设计监理招标",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "屋面外墙与防水",
+      "门窗玻璃与幕墙",
+      "给排水泵阀与卫浴",
+      "建工五金与紧固件"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "抗风加固彩钢屋面板与防台风高强紧固件",
+      "防风百叶窗、防火门及外墙防水涂料",
+      "校园雨水收集储水箱与排水管材"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Ministry of Education, Youth Development, Sports and Digital Transformation (CDB PERT Project)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2026-12-11"
+    },
+    "summary_zh": "CDB贷款PERT项目招标7所小学气候韧性改造设计与施工监理，主体改造工期为2027年Q1至2028年Q1。",
+    "market_insight": "气候韧性校园改造高度聚焦抗飓风屋面、防风门窗、高强锚栓紧固件与排水蓄水设施，2027 年 Q1 即进入采购期。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "customs-gov-lc-notice11-advance-ruling-2026",
+    "source_name": "Saint Lucia Customs & Excise Department (customs.gov.lc)",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://customs.gov.lc/news/832/news-and-updates-article-6",
+    "title_zh": "圣卢西亚海关11号通告：正式启用关税预裁定制度",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Customs & Excise Department",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚海关正式启用预先裁定制度（Advance Ruling），允许进口商出货前确认税则归类与原产地待遇。",
+    "market_insight": "对多 SKU 复合建工建材、机电设备及工具整柜进口利好，提前锁定 HS2022 税率可避免到港估价争议和清关延误。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "oecs-pert-cs03-tvet-upgrade-20261211",
+    "source_name": "OECS Commission (oecs.int) / GOSL e-GP",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://oecs.int/en/work-with-us/procurements/current-tenders?start=0",
+    "title_zh": "圣卢西亚PERT职教实训设施升级设计监理招标",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "室内装饰与饰面",
+      "电气照明与新能源",
+      "施工工具与测绘仪器"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "实训车间工业配电与防尘照明系统",
+      "职业技能培训用电动/手动及焊接工具",
+      "工业地坪涂料与隔断装修材料"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Government of Saint Lucia / Caribbean Development Bank (CDB)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2026-12-11"
+    },
+    "summary_zh": "CDB资助圣卢西亚PERT职教（TVET）实训设施升级设计监理EOI经由In-tend门户征集，今日截标。",
+    "market_insight": "职教工坊翻新既带动厂房机电装修建材需求，也预示后续教学用电动工具、焊机与实训设备采购。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "cdb-gis-mapping-survey-equipment-2026",
+    "source_name": "CDB Procurement Notices (caribank.org)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/development-climate-resilient-integrated-national-land-use-plan-technical-assistance-project",
+    "title_zh": "CDB国土规划项目采购GIS测绘与勘测仪器",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "施工工具与测绘仪器"
+    ],
+    "explicit_products": [
+      "GIS测绘与勘测仪器 (GIS Mapping and Survey Equipment)"
+    ],
+    "inferred_import_products": [
+      "RTK/全站仪激光测绘配件与三脚架",
+      "野外勘测防护箱与便携电源"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "Caribbean Development Bank (CDB)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "CDB气候韧性国土规划技术援助项目公布货物采购计划，2026年10月至2027年6月采购GIS测绘勘测设备。",
+    "market_insight": "明示直采精密测绘与地理信息勘测仪器，加勒比岛国完全无本土产能，100% 依赖进口。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "invest-slu-anse-la-raye-bpo-20261117",
+    "source_name": "Invest Saint Lucia (investstlucia.com)",
+    "source_type": "news",
+    "demand_signal_type": "商业/私营项目",
+    "url": "https://investstlucia.com/invest-saint-lucia-announces-plans-for-bpo-centre-in-anse-la-raye/",
+    "title_zh": "圣卢西亚投资局推进安斯拉雷BPO商业楼与球场翻新",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "室内装饰与饰面",
+      "暖通空调与机电",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "商用多联机空调与办公楼新风管道",
+      "办公吊顶、地板、隔断及节能LED面板灯",
+      "配电开关插座与户外球场围网照明"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Invest Saint Lucia (ISL)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "投资局就安斯拉雷Au Tabor现代化BPO商业楼建设及周边球场翻新召开说明会，承包商已确认按期推进。",
+    "market_insight": "商业办公楼与园区配套翻新将拉动商用 HVAC、办公精装材料与户外球场护栏照明的进口采购。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "slbs-iso17025-metrology-2026",
+    "source_name": "Saint Lucia Bureau of Standards (slbs.org)",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://www.slbs.org/",
+    "title_zh": "圣卢西亚标准局计量实验室获ISO 17025认证",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Bureau of Standards (SLBS)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "SLBS计量实验室获ISO/IEC 17025:2017认证，并持续推行强制产品标准（SLNS）与标贴抽检。",
+    "market_insight": "出口圣卢西亚的建工电气、测绘计量器具及建材需提前核对 SLBS 强制认证与英文合规标签要求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "stluciatimes-imo-shipping-emissions-20261209",
+    "source_name": "St. Lucia Times",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://stluciatimes.com/186677/2026/12/caribbean-pushes-for-fair-deal-in-global-shipping-emissions-talks/",
+    "title_zh": "加勒比国家呼吁IMO海运减排谈判保障岛国运价公平",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Caribbean Delegation / IMO",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "加勒比代表团在IMO全球海运净零排放谈判中力争公平机制，防范海运碳税大幅推高岛国大宗物资进口海运费。",
+    "market_insight": "加勒比重货建材（钢材、瓷砖、管材）对海运附加费极其敏感，需持续跟踪 IMO 碳定价对到岸成本的中长期影响。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "stluciatimes-aquatics-centre-2028-20261208",
+    "source_name": "St. Lucia Times",
+    "source_type": "news",
+    "demand_signal_type": "政府招标",
+    "url": "https://stluciatimes.com/186628/2026/12/sink-or-swim-aquatics-centre-coming-by-2028-says-casimir/",
+    "title_zh": "圣卢西亚官方表态水上运动中心力争2028年建成",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "给排水泵阀与卫浴",
+      "主体结构与钢材",
+      "室内装饰与饰面"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "泳池循环过滤水泵与水处理系统",
+      "防滑泳池专用瓷砖与特种防水涂料",
+      "大跨度防腐钢结构看台"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Ministry of Youth Development and Sports (Saint Lucia)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚体育官员卡西米尔表示国家水上运动中心项目仍推进中，目标2028年建成，现处前期落地观察阶段。",
+    "market_insight": "大型泳池场馆未来将形成专业水处理泵阀、防水胶泥及防腐钢结构的专项进口机会。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "invest-slu-tolyn-manufacturers-expansion-20261023",
+    "source_name": "Invest Saint Lucia (investstlucia.com)",
+    "source_type": "news",
+    "demand_signal_type": "商业/私营项目",
+    "url": "https://investstlucia.com/invest-saint-lucia-supports-tolyn-manufacturers-ltd-expansion-through-land-agreement/",
+    "title_zh": "圣卢西亚投资局签地协议支持Tolyn制造厂扩建",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "屋面外墙与防水",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "轻钢工业厂房结构与夹芯板屋面",
+      "工业配电柜与高棚 LED 照明"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Invest Saint Lucia / Tolyn Manufacturers Ltd.",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚投资局与本地老牌制造企业Tolyn Manufacturers签署土地协议，支持其本土产能扩建与新厂房落地。",
+    "market_insight": "本地工业用地落地通常在 3–6 个月后转化为轻钢厂房、彩钢屋面及工业配电采购需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "cdb-bahamas-water-supply-phase2-2027",
+    "source_name": "CDB Procurement Notices (caribank.org)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/bahamas-water-supply-improvement-project-phase-ii",
+    "title_zh": "CDB巴哈马供水改善二期多岛管网工程预告",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "给排水泵阀与卫浴",
+      "市政路桥与港口特种材料"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "HDPE/PVC 市政供水管材与管件",
+      "市政闸阀、消火栓与加压泵站设备"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Water & Sewerage Corporation (Bahamas) / CDB",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "CDB公布巴哈马二期供水改善项目11个多岛片区管网标段，计划于2027年2月至12月陆续启动采购。",
+    "market_insight": "区域 CDB 市政水务大盘持续扩容，管材泵阀类产品在加勒比多岛具备跨国复制供应潜力。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "stluciatimes-taiwan-grant-school-security-20261203",
+    "source_name": "St. Lucia Times",
+    "source_type": "news",
+    "demand_signal_type": "政府招标",
+    "url": "https://stluciatimes.com/186484/2026/12/taiwan-gives-saint-lucia-2-5-million-for-tourism-safer-schools-and-businesses/",
+    "title_zh": "台湾向圣卢西亚拨款含50万东加元校园安防升级",
+    "score": 5,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "建工五金与紧固件",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "校园金属围栏丝网与安全门锁五金",
+      "安防照明灯具与弱电布线管材"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "Office of the Prime Minister (Saint Lucia)",
+      "winning_contractor": null,
+      "budget_or_value": "EC$500,000 (school security portion)",
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚政府获250万东加元双边赠款，其中50万东加元专项用于提升公立学校校园安全设施。",
+    "market_insight": "中小额校园安防拨款常快速转化为金属围网、门禁五金及户外泛光照明等标准建工品采购。",
+    "requires_manual_download": false
+  }
+]
