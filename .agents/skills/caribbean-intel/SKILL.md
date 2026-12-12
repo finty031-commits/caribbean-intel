@@ -46,6 +46,8 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 - St. Lucia Times：`https://stluciatimes.com/`
 - Dawgen Global：`https://www.dawgen.global/`
 
+> **核心高优站点直连容错补捞规则**：凡是 Python 直连返回 `HTTP 307/403/503`（如 Sucuri/Cloudproxy 防护）或连接被拒/断开的核心高优站点（尤其是 `govt.lc/tenders`、`govt.lc/news`、`infrastructure.govt.lc`、`investstlucia.com`、`supplier.in-tend.co.uk`），**严禁直接跳过**，必须自动执行一次**不带 `site:` 前缀**的针对性网页搜索补捞（例如：`"govt.lc/tenders" 2026 OR 2027`、`"govt.lc/news" construction OR tender OR procurement 2026`、`"investstlucia.com" news 2026`、`"infrastructure.govt.lc" tender OR project 2026`、`"goslprocurement" OR "in-tendhost.co.uk" 2026 OR 2027`），将搜索命中的最新公开公告与详情链接纳入当日去重与打分流程。
+
 ## 4. 社交媒体、原生 RSS 与反爬规避策略（不硬爬登录墙）
 - **禁止直接模拟登录抓取 Facebook**，避免触发风控。
 
@@ -246,11 +248,11 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 以后定时触发该技能时，严格按以下顺序执行：
 1. **读取去重历史**：读取项目根目录的 `seen_history.json`，加载全部历史已扫描记录（含 `kept: true` 与 `kept: false`）的标准化 `url` / `url_hash` 及原文英文标题 `title_hash` 集合；
 2. **分级采集与初筛前去重**：
-   - 依次访问【一.1–3】中的全部招投标、政策港口及商会新闻站点；
+   - 依次访问【一.1–3】中的全部招投标、政策港口及商会新闻站点；若核心高优站点（尤其是 `govt.lc/tenders`、`govt.lc/news`、`infrastructure.govt.lc`、`investstlucia.com`、`supplier.in-tend.co.uk`）在 Python 直连时返回 `HTTP 307/403/503` 或连接被拒/断开，**不要直接跳过**，自动执行一次不带 `site:` 前缀的针对性网页搜索补捞（如 `"govt.lc/tenders" 2026 OR 2027`、`"investstlucia.com" news 2026`、`"infrastructure.govt.lc" tender OR project 2026`），将命中的最新公开公告与详情链接一并纳入去重与打分；
    - 解析【一.4.1】的 3 个免费原生 XML/Atom RSS 源（YouTube、Bluesky、Rayneau 博客），抓取近 72 小时条目（解析 `rayneau.blogspot.com` 时必须取 `<link rel="alternate" type="text/html">` 为链接并从 `<content>` 首句提取英文标题）；
    - 执行【一.4.2】的不带 `site:` 前缀的泛关键词社媒与行业侧翼检索（最近 7 天窗口）；
    - 按【一.4.3】配额策略判定：仅在**北京时间日期为单数日**（或用户手动要求强制测试社媒时）读取 `APIFY_API_TOKEN` 调用 Apify 抓取 7 个已验证的 Facebook 公开主页（`resultsLimit: 3`，严禁启用收费日期过滤参数）；双数日自动跳过并在早报巡检备注注明“Apify 社媒抓取：双数日轮休”；若凭证缺失、余额不足或超时，自动降级跳过并记录备注；
-   - 对每条抓到的原始信息，先计算标准化 URL（协议/域名小写、去末尾 `/`、剔除追踪参数与 `#fragment`）的 `url_hash` 及原文英文标题（去首尾空格、转小写、合并多余空白）的 `title_hash`，凡已存在于 `seen_history.json` 的一律在进入阶段一前直接跳过（单个站点若超时或报错则跳过，记录异常源名称并在早报或心跳卡片末尾注明，不得中断整体流程）；
+   - 对每条抓到的原始信息，先计算标准化 URL（协议/域名小写、去末尾 `/`、剔除追踪参数与 `#fragment`）的 `url_hash` 及原文英文标题（去首尾空格、转小写、合并多余空白）的 `title_hash`，凡已存在于 `seen_history.json` 的一律在进入阶段一前直接跳过（其他非核心站点若超时或报错则跳过，并在早报或心跳卡片末尾注明异常源及已触发搜索补捞的站点，不得中断整体流程）；
 3. **阶段一初筛与归档**：将去重后的新增原始条目按每批不超过 10 条、严格遵循【二】的规则逐批打分和结构化提取，把保留（`should_keep: true`）的 JSON 结果按天写入 `data/YYYY-MM-DD.json`（若当日无保留条目则写入空数组 `[]`）；
 4. **阶段二早报生成或“零新增”心跳推送**：
    - 若阶段一筛出的 `should_keep: true` 且评分 ≥ 5 分的有效条目 **≥ 1 条**：按【三】的模板生成当日早报（末尾附异常数据源说明，如有），通过环境变量 `FEISHU_WEBHOOK_URL` 以飞书交互式卡片 Schema 2.0 Markdown 格式推送（标题含“加勒比”，超长时自动拆分为两条卡片）；
