@@ -355,5 +355,40 @@
     "summary_zh": "世行贷款加勒比高效绿建项目（CEGEB）项目办公开招聘采购分析师（12月30日截止），为公建节能改造招标提速。",
     "market_insight": "CEGEB核心投向公共建筑光伏、高效空调与节能照明改造，PIU采购团队到位预示2027年将释放密集绿建设备标段。",
     "requires_manual_download": false
+  },
+  {
+    "item_id": "govt-lc-reoi-anse-la-raye-flood-mitigation-20270120",
+    "source_name": "Govt.lc Consultancies / Bluesky - Saint Lucia Gov",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.govt.lc/consultancies/consultancy-services-for-detailed-design-and-construction-supervision-for-flood-mitigation-investments-in-anse-la-raye",
+    "title_zh": "安斯拉雷防洪排涝与泵站工程详细设计及监理招标",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "给排水泵阀与卫浴",
+      "主体结构与钢材",
+      "工程机械与施工设备"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "大流量防洪排涝泵站水泵及阀门法兰",
+      "河道护岸石笼网、土工格栅与排水涵管",
+      "水工防洪墙建筑钢筋与钢板桩",
+      "河道清淤与土方排水施工机械"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Ministry of Economic Development and Youth Economy (Project Coordination Unit), Government of Saint Lucia",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-20"
+    },
+    "summary_zh": "世行资助圣卢西亚城市韧性防洪项目发布安斯拉雷防洪详细设计与FIDIC施工监理招标，涵盖河道治理、防洪堤及排水泵站，1月20日截止。",
+    "market_insight": "资质要求对标200万美元以上防洪与泵站工程，设计完成后将直接释放大口径排水泵阀、防洪护岸土工材料及水工钢材批量进口需求。",
+    "requires_manual_download": true
   }
 ]
