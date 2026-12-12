@@ -1,0 +1,359 @@
+[
+  {
+    "item_id": "cdb-award-svg-perseverance-bridges-20261130",
+    "source_name": "CDB Contract Awards",
+    "source_type": "tender",
+    "demand_signal_type": "中标待采购",
+    "url": "https://www.caribank.org/sites/default/files/publication-resources/CONTRACT%20AWARD%20INFORMATION%20%28WORKS%29%20-%20Perseverance%20Road%20Rehabilitation%20-%20Bridges.pdf",
+    "title_zh": "CDB圣文森特5座桥梁重建中标610万东加元",
+    "score": 9,
+    "tier": "S",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "市政路桥与港口特种材料",
+      "工程机械与施工设备",
+      "施工辅料化工与劳保"
+    ],
+    "explicit_products": [
+      "贝雷桥/装配式钢桥 (Bailey Bridges)",
+      "钢筋混凝土板桥 (Reinforced Concrete Slab Bridges)"
+    ],
+    "inferred_import_products": [
+      "桥梁建筑钢筋与结构型钢",
+      "边坡防冲刷土工格栅与防撞护栏",
+      "桥梁拆除及吊装重型施工机械",
+      "混凝土外加剂与模板脚手架"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Caribbean Development Bank (CDB) / Government of Saint Vincent and the Grenadines",
+      "winning_contractor": "Namalco Construction Services Limited",
+      "budget_or_value": "XCD 6,096,991.61",
+      "deadline": null
+    },
+    "summary_zh": "特多总包商Namalco中标圣文森特道路及5座桥梁灾后重建工程，含2座贝雷桥搭设与护坡，11月30日开工期18个月。",
+    "market_insight": "OECS核心岛国大额路桥工程刚启动，总包商近期将密集采购钢桥构件、钢筋、土工护坡材料及重机配件。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "cdb-award-belize-george-price-hwy-20260427",
+    "source_name": "CDB Contract Awards",
+    "source_type": "tender",
+    "demand_signal_type": "中标待采购",
+    "url": "https://www.caribank.org/sites/default/files/publication-resources/Contract%20Award%20Notice_Civil%20Works_GPH_Lot1.docx",
+    "title_zh": "CDB伯利兹主干公路与运河桥中标3275万美元",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "主体结构与钢材",
+      "工程机械与施工设备"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "道路改性沥青与土工合成材料",
+      "桥梁钢筋、预应力钢绞线及支座",
+      "波形护栏、排水涵管与标线材料",
+      "重型路面摊铺与压实机械"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Caribbean Development Bank (CDB) / Government of Belize",
+      "winning_contractor": "Cisco Construction Ltd.",
+      "budget_or_value": "USD 32,749,510.00",
+      "deadline": null
+    },
+    "summary_zh": "伯利兹Cisco Construction中标第八公路项目一标段，含伯登运河大桥重建，施工期30个月正处于在建采购高峰。",
+    "market_insight": "超3200万美元跨年度基建大单持续拉动加勒比区域沥青、桥梁钢材及筑路设备配件的长周期进口需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "oprtt-ttec-26084-mayaro-66kv-20270114",
+    "source_name": "OPR Trinidad & Tobago (ProcureTT)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.trinidadandtobagotenders.com/tender/the-infrastructure-upgrade-and-refurbishment-mayaro-galeota-66kv-circuit-9217421.php",
+    "title_zh": "特多电力公司66kV输电线路升级改造招标",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "电气照明与新能源",
+      "主体结构与钢材",
+      "建工五金与紧固件"
+    ],
+    "explicit_products": [
+      "66kV高压输电线路改造 (Mayaro - Galeota 66kV Circuit)"
+    ],
+    "inferred_import_products": [
+      "高压架空铝绞线与绝缘子金具",
+      "热镀锌输电钢塔/电杆及高强紧固件",
+      "66kV高压开关柜与继电保护设备",
+      "电力架线及高空作业专用工具"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Trinidad and Tobago Electricity Commission (T&TEC)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-14"
+    },
+    "summary_zh": "特多电力公司公开招标升级翻新Mayaro至Galeota 66kV高压输电线路（26084），2027年1月14日截标。",
+    "market_insight": "高压电网翻新对耐盐雾防腐镀锌钢构件、铝绞线缆及66kV配电金具具有强海外采购依赖（需注意特多60Hz制式）。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "cdb-guyana-htti-blockd-equipment-20261222",
+    "source_name": "CDB Procurement Notices",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/hospitality-and-tourism-training-institute-project-3",
+    "title_zh": "CDB圭亚那酒店旅游学院D栋配套设备招标",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "暖通空调与机电",
+      "室内装饰与饰面",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [
+      "D栋配套设施设备 (Equipment for Block D)"
+    ],
+    "inferred_import_products": [
+      "商用暖通制冷与机电成套设备",
+      "室内商业照明与配电控制箱",
+      "商用空间装饰面材及卫浴洁具"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Ministry of Education, Government of Guyana (CDB Financed)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2026-12-22"
+    },
+    "summary_zh": "CDB贷款资助圭亚那教育部新建及装配酒店旅游培训学院，现公开招标采购D栋配套货物设备，12月22日截标。",
+    "market_insight": "CDB直接货物采购标书仅限成员国合格企业投标，体现加勒比新建文旅公建项目进入机电与室内设备装配阶段。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "oprtt-ptsc-nov2026-works-goods-20270113",
+    "source_name": "OPR Trinidad & Tobago (ProcureTT)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://procurett.oprtt.org/tenders/",
+    "title_zh": "特多公交公司房建维修与电气混凝土工程招标",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "电气照明与新能源",
+      "建工五金与紧固件"
+    ],
+    "explicit_products": [
+      "金属围栏 (Fencing)",
+      "楼梯及阶梯构件 (Stairs and Stairways)"
+    ],
+    "inferred_import_products": [
+      "建筑钢筋与混凝土修补化工辅料",
+      "商用建筑配电线缆与照明灯具",
+      "镀锌围栏紧固件与工业门锁五金"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Public Transport Service Corporation (PTSC)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-13"
+    },
+    "summary_zh": "特多公交公司发布综合货物工程招标，涵盖商业办公楼施工、围栏、楼梯、电气系统及混凝土修缮，1月13日截标。",
+    "market_insight": "标书明确列示围栏、楼梯构件与电气混凝土维修UNSPSC品目，须经OPR供应商库预审后下载详细清单。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "oprtt-swmcol-landfill-equipment-20270106",
+    "source_name": "OPR Trinidad & Tobago (ProcureTT)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://procurett.oprtt.org/tenders/",
+    "title_zh": "特多固废公司公开招标租赁填埋场重型机械",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "工程机械与施工设备"
+    ],
+    "explicit_products": [
+      "填埋场工程机械与作业车辆 (Landfill Equipment and Vehicles)"
+    ],
+    "inferred_import_products": [
+      "履带推土机与垃圾压实机械配件",
+      "重型挖机装载机液压与易损件",
+      "重型工程轮胎与现场劳保PPE"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Trinidad and Tobago Solid Waste Management Company Limited (SWMCOL)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-06"
+    },
+    "summary_zh": "特多固废管理公司公开招标租赁填埋场重型施工机械、特种作业车辆及操作运维团队，2027年1月6日截标。",
+    "market_insight": "高负荷填埋场机械租赁需求持续旺盛，直接带动当地设备租赁商对进口土方机械及耐磨底盘/液压备件采购。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "govt-lc-public-holiday-dec14-2026",
+    "source_name": "Govt.lc News / Ministry of Infrastructure",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://www.govt.lc/news/monday-december-14-2026-to-be-observed-as-a-public-holiday",
+    "title_zh": "圣卢西亚12月14日补休公共假期暂停清关办公",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Office of the Prime Minister (Government of Saint Lucia)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "因12月13日圣卢西亚国庆日适逢周日，总理办公室通告12月14日周一补休法定公假，政务与银行窗口暂停办公。",
+    "market_insight": "叠加12月圣诞海运旺季海关超72小时放行占比仍达15.8%，下周一补休将进一步拉长卡斯特里港建材清关提柜周期。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "wto-tfad-slu-nesw-extended-2028",
+    "source_name": "WTO TFA Database / Saint Lucia Customs",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://tfadatabase.org/members/saint-lucia/technical-assistance-projects/article-10-4",
+    "title_zh": "圣卢西亚电子单一窗口延期至2028年6月落地",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Government of Saint Lucia / WTO Trade Facilitation Agreement Database",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚国家贸易电子单一窗口尚在评标阶段，WTO贸易便利化委员会已批准其正式上线期限由2026年底延至2028年6月。",
+    "market_insight": "未来一年半圣卢西亚仍将沿用ASYCUDA与多部门分头审批机制，出口商须提前预留SLBS合规审核与清关冗余时间。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "govt-lc-barre-denis-hrdc-handover-20261209",
+    "source_name": "Govt.lc News / St. Lucia Times",
+    "source_type": "news",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.govt.lc/news/renovated-barre-denis-hrdc-to-unlock-new-opportunities-for-residents",
+    "title_zh": "巴雷丹尼斯社区中心翻新移交并拟追加设施配套",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "室内装饰与饰面",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "室内LED照明灯具与配电开关",
+      "社区培训空间装饰与教学设备",
+      "公建门窗五金与卫浴洁具"
+    ],
+    "import_dependency": "Medium",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "Ministry of Equity, Social Justice, Gender, Older Persons, Labour, Cooperatives and Consumer Affairs",
+      "winning_contractor": "Selenus Darcy",
+      "budget_or_value": "XCD 229,680",
+      "deadline": null
+    },
+    "summary_zh": "承包商Selenus Darcy以22.97万东加元完成巴雷丹尼斯社区中心翻新，议员称仍需补充配套设施。",
+    "market_insight": "新增一名本地公建翻新承包商线索，同时反映圣卢西亚社区中心修缮交付后存在二次室内机电与器材补配需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "govt-lc-women-public-procurement-20261207",
+    "source_name": "Govt.lc News / St. Lucia Times",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://www.govt.lc/news/leveling-the-playing-field-women-led-businesses-targeted-in-public-procurement-push",
+    "title_zh": "圣卢西亚财政部联手世行扩大建工等公采参与面",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Unknown",
+    "key_entities": {
+      "issuing_org": "Department of Finance (Office of Public Procurement) / World Bank",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚公共采购办公室联合世行开展专项培训，推动女性主导企业提升在建筑施工等政府采购标段中的投标占比。",
+    "market_insight": "世行数据显示当地女性注册企业占39%但公采仅占5%-7%，政策倾斜或催生更多本土中小型建工分包及贸易新买家。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "govt-lc-cegeb-procurement-analyst-20261230",
+    "source_name": "Govt.lc Consultancies",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.govt.lc/consultancies/request-for-expressions-of-interest--procurement-analyst2",
+    "title_zh": "世行CEGEB绿建项目招采购分析师预热招标",
+    "score": 5,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "电气照明与新能源",
+      "暖通空调与机电"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "高能效LED照明与屋顶光伏组件",
+      "变频商用暖通空调与节能机电设备",
+      "建筑节能保温门窗与能耗监测仪表"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Ministry of Physical Development and Public Utilities (PIU, CEGEB Project - World Bank IDA-77110)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2026-12-30"
+    },
+    "summary_zh": "世行贷款加勒比高效绿建项目（CEGEB）项目办公开招聘采购分析师（12月30日截止），为公建节能改造招标提速。",
+    "market_insight": "CEGEB核心投向公共建筑光伏、高效空调与节能照明改造，PIU采购团队到位预示2027年将释放密集绿建设备标段。",
+    "requires_manual_download": false
+  }
+]
