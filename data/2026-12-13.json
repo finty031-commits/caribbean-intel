@@ -1,0 +1,162 @@
+[
+  {
+    "item_id": "montserrat-little-bay-roro-ramp-aecon-20261126",
+    "source_name": "Discover Montserrat / CDB",
+    "source_type": "tender",
+    "demand_signal_type": "中标待采购",
+    "url": "https://discovermni.com/2026/11/26/government-of-montserrat-signs-contract-to-stabilise-little-bay-roro-ramp",
+    "title_zh": "蒙特塞拉特签约AECON加固Little Bay港滚装坡道",
+    "score": 8,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "主体结构与钢材",
+      "工程机械与施工设备"
+    ],
+    "explicit_products": [
+      "滚装码头坡道加固工程 (RoRo Ramp Stabilisation Works)"
+    ],
+    "inferred_import_products": [
+      "海工耐腐蚀钢筋与结构型钢",
+      "港口防撞护舷与系泊五金件",
+      "水下混凝土外加剂与防腐涂料"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Government of Montserrat / Montserrat Port Authority (CDB & UKCIF)",
+      "winning_contractor": "AECON International Construction Services Inc.",
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "蒙特塞拉特政府与AECON签约于12月首周启动Little Bay港RoRo坡道加固，CDB同步督导并筹备后续港口开发招标。",
+    "market_insight": "OECS港口基建进入实质施工与二期招标衔接期，总包商AECON短期内存在海工钢材、防腐材料及港机租赁需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "fb-mandc-degreaser-doorbuster-20261211",
+    "source_name": "Facebook - M&C Home Depot",
+    "source_type": "social",
+    "demand_signal_type": "本地商超主推/促销",
+    "url": "https://www.facebook.com/mandchomedepot/posts/pfbid0KG8ff5r6JYB5YNX2AUcp42ZKZEtJmAKm2zJMg1fL2zKz46AHdLnDvY3cjwhxE4d4l",
+    "title_zh": "M&C建材超市周末特惠主推重油污工业清洗剂",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "施工辅料化工与劳保"
+    ],
+    "explicit_products": [
+      "重油污工业清洗剂 (Elbow Grease Heavy Duty Degreaser)"
+    ],
+    "inferred_import_products": [
+      "金属与工程工具除油防锈剂",
+      "工地机械维保清洁化学辅料"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "M&C Home Depot (Saint Lucia)",
+      "winning_contractor": null,
+      "budget_or_value": "XCD 12.99 (Original XCD 19.76)",
+      "deadline": "2026-12-20"
+    },
+    "summary_zh": "圣卢西亚M&C Home Depot推出12月18至20日门市特惠，金属与工具重油污清洗剂由EC$19.76降至EC$12.99。",
+    "market_insight": "本地龙头建材五金商超年末聚焦高周转化学维保辅料促销，反映节前工地设备维保及家装清洁备货需求活跃。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "cdb-dominica-physical-planning-gis-20261213",
+    "source_name": "CDB BRIDGE Procurement",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/improving-climate-resilient-land-use-planning-and-institutional-strengthening-physical-planning",
+    "title_zh": "CDB多米尼克建筑规范更新与GIS勘测仪器采购",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "施工工具与测绘仪器",
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [
+      "GIS 制图与工程勘测设备 (GIS Mapping and Survey Equipment)"
+    ],
+    "inferred_import_products": [
+      "高精度 GNSS RTK 与全站仪测量设备",
+      "工程测绘传感器与激光测距仪"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Ministry of Housing and Urban Development (Dominica) / Caribbean Development Bank",
+      "winning_contractor": null,
+      "budget_or_value": "USD 750,000",
+      "deadline": null
+    },
+    "summary_zh": "CDB向多米尼克提供75万美元资金，用于修订建筑规范执行程序并在2026年7月至2027年2月采购GIS测绘勘测设备。",
+    "market_insight": "OECS成员国同步推进抗灾建筑规范升级与测绘硬件采购，2027年Q1前勘测仪器进口窗口持续开放。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "cdb-tt-water-resources-hydroclimatic-20261213",
+    "source_name": "CDB BRIDGE Procurement",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.caribank.org/work-with-us/procurement/procurement-notices/development-climate-risk-formed-water-resources-master-plan-trinidad-and-tobago",
+    "title_zh": "CDB特多水资源总规拟2027年Q1采购安装水文设备",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "施工工具与测绘仪器",
+      "给排水泵阀与卫浴"
+    ],
+    "explicit_products": [
+      "水文气候监测设备供货与安装 (Hydroclimatic Equipment)"
+    ],
+    "inferred_import_products": [
+      "水位流量监测传感器与遥测终端",
+      "户外防腐蚀安装立柱与离网光伏套件"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Ministry of Public Utilities (Trinidad and Tobago) / Caribbean Development Bank",
+      "winning_contractor": null,
+      "budget_or_value": "USD 750,000",
+      "deadline": null
+    },
+    "summary_zh": "CDB资助特多公用事业部75万美元水资源总规项目，预计2027年1至3月公开招标采购并安装水文气候监测设备。",
+    "market_insight": "区域水务气候韧性投资带动户外水文监测仪器与配套离网供电、防腐蚀支架的跨季进口采购预期。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "times-186613-slu-cip-2030-closure-20261207",
+    "source_name": "St. Lucia Times",
+    "source_type": "policy",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://stluciatimes.com/186613/2026/12/saint-lucia-open-to-2030-cip-closure-still-wants-revenue-safeguards",
+    "title_zh": "圣卢西亚拟接受欧盟2030年关停CIP但要求发展补偿",
+    "score": 5,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Government of Saint Lucia / Office of the Deputy Prime Minister",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2029-01-31"
+    },
+    "summary_zh": "副总理表示圣卢西亚愿接受欧盟提议于2030年1月关停CIP（2029年1月底截止申请），但要求财政发展支持以对冲资金缺口。",
+    "market_insight": "CIP长期是圣卢西亚酒店地产与基建融资重要来源，2029年前窗口期可能刺激获批地产项目加速落地，2030年后需关注基建资金替代。",
+    "requires_manual_download": false
+  }
+]
