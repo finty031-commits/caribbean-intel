@@ -12,10 +12,12 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
   - 统一采用飞书自定义机器人交互式卡片 **Schema 2.0 Markdown 格式**（`POST $FEISHU_WEBHOOK_URL`，`msg_type: "interactive"`，`card.schema: "2.0"`，`body.elements` 使用 `markdown` 组件），确保表格、加粗和链接排版清晰，且**每条卡片标题或正文均包含关键词“加勒比”**；若早报过长接近单条上限，按章节自动拆分为两条卡片发送，并校验响应状态码（`code == 0` 或 `StatusCode == 0`）。
   - **零新增心跳提示**：若当日去重及初筛后有效新增情报为 `0` 条，仍须向飞书发送一条简短的巡检确认卡片（标题含“加勒比”，如 `✅ 加勒比建工情报每日巡检 | YYYY-MM-DD（今日无新增）`），注明已巡检数据源数量、去重/淘汰条数、异常站点（如有）及“今日无新增”状态，用于确认定时任务存活。
 - **运行环境**：`Remote` 模式。
-  - 每次执行完成后，必须自动将更新后的 `seen_history.json` 和当日 `data/YYYY-MM-DD.json` 存档提交（`git commit`）并推送（`git push`）回关联的远程 Git 仓库，确保下一次定时任务能够继承最新去重历史与数据沉淀。
+  - 每次执行完成后，必须自动将更新后的 `seen_history.json` 和当日 `data/YYYY-MM-DD.json` 存档提交（`git commit`）并推送（`git push origin main`）回关联的远程 Git 仓库，确保下一次定时任务能够继承最新去重历史与数据沉淀。
+  - **Git 推送 403 自动兜底规则**：执行 `git push origin main` 时，若返回 HTTP 403 或权限错误，且环境变量 `GIT_PUSH_TOKEN` 非空，自动通过临时 `GIT_ASKPASS` 辅助脚本（用户名为 `x-access-token`、密码从 `$GIT_PUSH_TOKEN` 读取，权限 `700`，推送后立即 `rm -f` 删除）执行 `git push origin main`。严禁将 Token 写入 `.git/config`、remote URL 或在任何命令输出/日志中打印明文 Token。
 - **外部凭证与环境变量**：
   - `FEISHU_WEBHOOK_URL`（必填）：飞书群机器人 Webhook 地址；严禁在日志、终端或报告中打印明文。
   - `APIFY_API_TOKEN`（社媒增强）：用于单数日调用 Apify 抓取 7 个 Facebook 公开主页；若未配置或额度不足，自动降级跳过并在早报巡检备注中注明，严禁中断主流程或打印明文。
+  - `GIT_PUSH_TOKEN`（Git 推送兜底）：当默认凭证 `git push origin main` 返回 HTTP 403/权限错误时，供临时 `GIT_ASKPASS` 脚本读取；严禁打印明文或写入 `.git/config`。
 - **持久化文件约定**：
   - `seen_history.json`（项目根目录）：JSON 数组，同时记录当次**保留**（`should_keep: true`）与**淘汰**（`should_keep: false`）的全部已扫描条目，防止后续每天重复评估同一批噪音。每条记录包含：`url`（标准化后的 URL：协议与域名小写、去除末尾 `/`、剔除 `utm_*`/`fbclid` 等追踪参数及 `#fragment`）、`url_hash`（标准化 URL 的 SHA-256 哈希）、`title_en`（原文英文标题）、`title_hash`（规范化原文英文标题的 SHA-256 哈希）、`kept`（布尔值 `true`/`false`）及 `seen_date`（`YYYY-MM-DD`）。
   - `data/YYYY-MM-DD.json`（项目 `data/` 目录）：按天保存阶段一输出的保留条目（`should_keep: true`）JSON 数组，用于后续按周/月汇总统计加勒比市场进口需求最高的建工品类。
@@ -257,4 +259,4 @@ description: 加勒比建工市场每日情报监控与进口需求分析技能�
 4. **阶段二早报生成或“零新增”心跳推送**：
    - 若阶段一筛出的 `should_keep: true` 且评分 ≥ 5 分的有效条目 **≥ 1 条**：按【三】的模板生成当日早报（末尾附异常数据源说明，如有），通过环境变量 `FEISHU_WEBHOOK_URL` 以飞书交互式卡片 Schema 2.0 Markdown 格式推送（标题含“加勒比”，超长时自动拆分为两条卡片）；
    - 若有效新增情报为 **`0` 条**：向 `FEISHU_WEBHOOK_URL` 发送一条简短的“零新增”心跳确认卡片（Schema 2.0 `interactive`，标题含“加勒比”，如 `✅ 加勒比建工情报每日巡检 | YYYY-MM-DD（今日无新增）`），说明本次已巡检数据源数量、历史去重/本轮淘汰条数、异常站点（如有）及定时任务存活状态；
-5. **全量更新历史与 Remote Git 同步**：将本次所有新扫描条目——包括**保留条目**（`"kept": true`）与**被淘汰噪音条目**（`"kept": false`）——按标准化 `url`、`url_hash`、原文英文标题 `title_en`、`title_hash`、`kept`、`seen_date` 格式追加写入 `seen_history.json` 并持久化保存，避免次日重复评估噪音；随后在 `Remote` 环境下执行 `git add seen_history.json data/YYYY-MM-DD.json`、`git commit`（如 `chore(intel): archive YYYY-MM-DD daily intel`）并 `git push` 回关联仓库，完成闭环存档。
+5. **全量更新历史与 Remote Git 同步**：将本次所有新扫描条目——包括**保留条目**（`"kept": true`）与**被淘汰噪音条目**（`"kept": false`）——按标准化 `url`、`url_hash`、原文英文标题 `title_en`、`title_hash`、`kept`、`seen_date` 格式追加写入 `seen_history.json` 并持久化保存，避免次日重复评估噪音；随后在 `Remote` 环境下执行 `git add seen_history.json data/YYYY-MM-DD.json`、`git commit`（如 `chore(intel): archive YYYY-MM-DD daily intel`）并 `git push origin main` 回关联仓库，完成闭环存档。若 `git push origin main` 返回 HTTP 403 或权限错误且环境变量 `GIT_PUSH_TOKEN` 非空，自动通过临时 `GIT_ASKPASS` 脚本（用户名 `x-access-token`、密码读取 `$GIT_PUSH_TOKEN`，权限 `700`，用后立即 `rm -f` 删除）完成推送，严禁写入 `.git/config` 或打印明文 Token。

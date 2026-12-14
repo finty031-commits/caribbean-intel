@@ -83,4 +83,5 @@ description: 加勒比建工月度选品与进口需求复盘技能。按自然�
 ## 四、 飞书推送与 Git 归档
 1. 通过环境变量 `FEISHU_WEBHOOK_URL` 以飞书交互式卡片（`msg_type: "interactive"`，Schema 2.0 Markdown 格式，标题模板色用 `purple` 紫色以区分每日蓝色早报）发送复盘报告。
 2. 所有卡片标题均必须包含关键词 `加勒比`（如 `🏆 加勒比建工进口需求 Top 10 月度复盘 (1/2) | YYYY-MM`）；若超过 4500 字符或 14000 UTF-8 字节，按章节自动拆分为多条卡片发送，并校验返回 `code == 0`。
-3. 推送成功后，将 `reports/monthly/{TARGET_MONTH}-stats.json` 与 `reports/monthly/{TARGET_MONTH}.md` 自动 `git add`、`commit` 并 `push` 到 `origin/main`。
+3. 推送成功后，将 `reports/monthly/{TARGET_MONTH}-stats.json` 与 `reports/monthly/{TARGET_MONTH}.md` 自动 `git add`、`commit` 并 `git push origin main`。
+4. **Git 推送 403 自动兜底规则**：执行 `git push origin main` 时，若返回 HTTP 403 或权限错误，且环境变量 `GIT_PUSH_TOKEN` 非空，自动通过临时 `GIT_ASKPASS` 辅助脚本（用户名为 `x-access-token`、密码从 `$GIT_PUSH_TOKEN` 读取，权限 `700`，推送后立即 `rm -f` 删除）执行 `git push origin main`。严禁将 Token 写入 `.git/config`、remote URL 或在任何命令输出/日志中打印明文 Token。
