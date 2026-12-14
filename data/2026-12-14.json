@@ -1,0 +1,67 @@
+[
+  {
+    "item_id": "svg-eprocure-project-engineer-school-20261218",
+    "source_name": "SVG eProcure (OECS)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://procurement.gov.vc/eprocure/images/pdf/CurrentBids/Request_for_Expressions_of_Interest_Project_Engineer_2026_R2.pdf",
+    "title_zh": "圣文森特学校改善项目工程监理/项目工程师招标",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "主体结构与钢材",
+      "室内装饰与饰面",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "建筑钢材与水泥",
+      "室内瓷砖与涂料",
+      "配电箱与照明灯具"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Government of Saint Vincent and the Grenadines (School Improvement Project)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2026-12-18"
+    },
+    "summary_zh": "圣文森特（OECS）学校改善项目公开征集项目工程师意向书，截止2026年12月18日，预示后续校舍新建或翻新工程采购。",
+    "market_insight": "OECS教育基建项目进入工程管理招标阶段，后续将带动钢材、装饰装修及基础电气照明等岛国高依赖进口建材需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "svg-eprocure-grenadines-waterfronts-20270115",
+    "source_name": "SVG eProcure (OECS)",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://procurement.gov.vc/eprocure/images/pdf/CurrentBids/REOI_Development_of_a_Master_Plan_for_Ashton_Clifton_and_Port_Elizabeth_Waterfronts.pdf",
+    "title_zh": "格林纳丁斯三处港口岸线总体规划咨询招标",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "主体结构与钢材"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "码头防撞与护舷设施",
+      "海工耐腐钢材与紧固件",
+      "土工布与护岸材料"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Government of Saint Vincent and the Grenadines (Caribbean Connectivity and Logistics Regional Program)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-15"
+    },
+    "summary_zh": "加勒比互联互通与物流区域计划（OECS）就Ashton、Clifton及Port Elizabeth岸线总体规划公开征集意向书，截止2027年1月15日。",
+    "market_insight": "区域港口与岸线物流升级处于前期规划阶段，后续海工建设将产生耐腐钢材、港口防撞设施及土工材料等大宗进口需求。",
+    "requires_manual_download": false
+  }
+]
