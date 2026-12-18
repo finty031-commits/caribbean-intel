@@ -1,0 +1,235 @@
+[
+  {
+    "item_id": "slaspa-catcop-ais-hybrid-20261217",
+    "source_name": "SLASPA RFP",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.slaspa.com/media/attachments/2026/12/17/reoi-individual-ais-hybrid-advertisement.pdf",
+    "title_zh": "SLASPA招标聘请CATCOP机场基建专家推进航空工程",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料",
+      "主体结构与钢材",
+      "电气照明与新能源"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "机场跑道沥青与道面材料",
+      "航空助航灯光与高压电缆",
+      "排水涵管与结构钢材"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Air and Sea Ports Authority (SLASPA) / CATCOP",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-02-05"
+    },
+    "summary_zh": "SLASPA依托世行CATCOP项目公开征集混合办公模式机场基建专家意向书，截止2027年2月5日，统筹圣卢西亚机场空侧及基础设施改造落地。",
+    "market_insight": "世行资助的CATCOP航空基建项目进入关键技术督导补强阶段，后续跑道翻修、航站区改扩建将持续拉动机场特种铺装、助航照明及钢材进口需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "slaspa-catcop-aeronautical-survey-20270115",
+    "source_name": "In-tend GoSL / World Bank CATCOP",
+    "source_type": "tender",
+    "demand_signal_type": "政府招标",
+    "url": "https://www.startupnetworks.co.uk/links/link/43562-aeronautical-survey-for-hewanorra-international-airport-uvf-george-f-l-charles-airport-slu-st-lucia/",
+    "title_zh": "SLASPA公开询价双机场航空地形与障碍物测绘服务",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "施工工具与测绘仪器",
+      "市政路桥与港口特种材料"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "高精度GNSS与全站仪测绘设备",
+      "激光雷达与航测无人机系统",
+      "机场障碍物标识与航空警示灯具"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Saint Lucia Air and Sea Ports Authority (SLASPA)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": "2027-01-15"
+    },
+    "summary_zh": "SLASPA在世行CATCOP项目（P170860）下发布UVF与SLU双机场地形与障碍物测绘RFQ（Ref: LC-SLASPA-570063-NC-RFQ），2027年1月15日截标。",
+    "market_insight": "测绘需满足ICAO Annex 4/14/15及ECCAA AC-008规范，是双机场跑道及净空工程施工前的关键前置采购，带动专业测绘仪器及航空安全标识需求。",
+    "requires_manual_download": true
+  },
+  {
+    "item_id": "stluciatimes-wasco-drought-storage-20261215",
+    "source_name": "St. Lucia Times",
+    "source_type": "news",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://stluciatimes.com/186823/2026/12/record-low-rainfall-puts-saint-lucias-water-supply-under-pressure",
+    "title_zh": "圣卢西亚旱情破55年纪录，官方呼吁居民企业扩容储水设施",
+    "score": 7,
+    "tier": "A",
+    "should_keep": true,
+    "standard_categories": [
+      "给排水泵阀与卫浴",
+      "屋面外墙与防水"
+    ],
+    "explicit_products": [
+      "储水设施 (Water Storage Capacity)",
+      "防漏管道 (Leaking Pipes Repair)",
+      "雨水收集系统 (Rainwater Harvesting)"
+    ],
+    "inferred_import_products": [
+      "滚塑PE储水箱与高位蓄水罐",
+      "PVC/HDPE给水管材管件",
+      "家用及商用增压水泵与浮球阀门",
+      "屋面天沟落水及雨水过滤配件"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Water and Sewerage Company (WASCO) & Saint Lucia Meteorological Services",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚南部雨季降雨量创55年新低，气象局与水务公司WASCO预计旱季缺水加剧，公开呼吁家庭及工商业户扩建储水容量并检修漏损管网。",
+    "market_insight": "极端干旱预警叠加工农业部雨水储水箱招标，将在2026年12月至2027年Q1强力刺激岛内五金建材商的PE储水罐、增压水泵及PVC管阀补库需求。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "govtlc-cegeb-pm-award-20261216",
+    "source_name": "Govt.lc Tenders (搜索补捞)",
+    "source_type": "tender",
+    "demand_signal_type": "中标待采购",
+    "url": "https://www.govt.lc/tenders/contract-award-notice--individual-consultant-to-provide-service-as-a-project-manager",
+    "title_zh": "加勒比高效绿色节能建筑项目(CEGEB)项目经理中标公示",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "电气照明与新能源",
+      "暖通空调与机电",
+      "门窗玻璃与幕墙"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [
+      "LED高效照明灯具与智能配电",
+      "高能效变频空调(HVAC)机组",
+      "屋顶光伏组件与储能逆变器",
+      "建筑隔热节能玻璃与密封门窗"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Medium",
+    "key_entities": {
+      "issuing_org": "Ministry of Infrastructure, Ports, Physical Development and Urban Renewal (MIPPDUR)",
+      "winning_contractor": "Individual Consultant (Ref: LC-MIPPDUR-521882-CS-INDV-01)",
+      "budget_or_value": "XCD 216,015.00",
+      "deadline": null
+    },
+    "summary_zh": "世行IDA-77110资助的CEGEB绿色节能建筑项目公示项目经理12个月合同中标结果（21.6万东加元），推动公共建筑节能改造落地。",
+    "market_insight": "项目经理与财务管理专员同步就位，预示公共机构建筑的太阳能光伏、节能空调及LED照明等高依赖进口机电设备招标即将加速。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "rayneau-blog-electrical-safety-20261217",
+    "source_name": "Rayneau Blog",
+    "source_type": "social",
+    "demand_signal_type": "本地商超主推/促销",
+    "url": "https://rayneau.blogspot.com/2026/12/dont-let-electrical-fault-spoil-your.html",
+    "title_zh": "建材龙头Rayneau节前力推用电安全与过载保护配件",
+    "score": 6,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "电气照明与新能源",
+      "施工辅料化工与劳保"
+    ],
+    "explicit_products": [
+      "带过载保护接线板 (Rated Power Strips with Overload Protection)",
+      "断路器 (Circuit Breakers)",
+      "电线电缆与延长线 (Electrical Cords & Cables)",
+      "电气安全防护配件 (Protective Electrical Accessories)"
+    ],
+    "inferred_import_products": [
+      "美标/英标防过载插座与配电排插",
+      "微型断路器(MCB)与漏电保护开关",
+      "户外防水延长线及电工绝缘辅材"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "Rayneau Construction and Industrial Products (RCIP)",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "本地龙头建材商Rayneau发布圣诞季家居电气安全指南，重点科普避免线路过载并引导采购额定过载保护插排、断路器及合规电线电缆。",
+    "market_insight": "圣诞装修与节庆亮化高峰期推升民用及商业配电保护件需求，圣卢西亚民用建筑同时存在英标240V/50Hz与美标110V电器混用场景，过载保护件刚需强。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "stluciatimes-west-coast-road-markings-20261216",
+    "source_name": "St. Lucia Times",
+    "source_type": "news",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://stluciatimes.com/186828/2026/12/edward-addresses-west-coast-road-speed-bump-concerns",
+    "title_zh": "圣卢西亚西海岸公路减速带标线整改凸显路标材料需求",
+    "score": 5,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "市政路桥与港口特种材料"
+    ],
+    "explicit_products": [
+      "白色道路标线漆 (White Road Marking Paint)"
+    ],
+    "inferred_import_products": [
+      "高反光热熔/冷涂道路标线涂料",
+      "橡胶/预制道路减速带与道钉",
+      "交通警示标识牌与反光膜"
+    ],
+    "import_dependency": "High",
+    "demand_scale": "Small",
+    "key_entities": {
+      "issuing_org": "Ministry of Infrastructure, Ports, Transport, Physical Development and Urban Renewal",
+      "winning_contractor": null,
+      "budget_or_value": null,
+      "deadline": null
+    },
+    "summary_zh": "Cul de Sac路段西海岸公路新设减速带因初期缺乏警示标志且临时使用白漆引发驾驶人投诉，基建部长回应已完成合规标线整改。",
+    "market_insight": "反映西海岸路网施工方存在临时挪用白漆替代专用减速带黄漆及警示标牌缺货问题，市政道路工程对合规道路标线涂料与交通设施备货敏感。",
+    "requires_manual_download": false
+  },
+  {
+    "item_id": "stluciatimes-cip-revenue-infra-20261216",
+    "source_name": "St. Lucia Times",
+    "source_type": "news",
+    "demand_signal_type": "政策/清关动态",
+    "url": "https://stluciatimes.com/186834/2026/12/hilaire-reports-dip-in-cip-applications-revenue",
+    "title_zh": "圣卢西亚CIP营收同比降22%至3.13亿东加元，影响基建财源",
+    "score": 5,
+    "tier": "B",
+    "should_keep": true,
+    "standard_categories": [
+      "宏观政策与行业通告"
+    ],
+    "explicit_products": [],
+    "inferred_import_products": [],
+    "import_dependency": "N/A",
+    "demand_scale": "Large",
+    "key_entities": {
+      "issuing_org": "Citizenship by Investment Unit / Deputy Prime Minister Dr. Ernest Hilaire",
+      "winning_contractor": null,
+      "budget_or_value": "XCD 313.1M gross / XCD 103.4M surplus",
+      "deadline": null
+    },
+    "summary_zh": "圣卢西亚投资入籍计划(CIP)2025/26财年总营收3.131亿东加元（同比降约22%），净盈余1.034亿东加元，官方重申该资金系医疗、学校、道路、水务与住房建设关键财源。",
+    "market_insight": "CIP财政净收入回落将约束政府自筹基建拨款节奏，2027年岛内大宗建工采购将更加依赖世行(WB)及加勒比开发银行(CDB)多边贷款项目。",
+    "requires_manual_download": false
+  }
+]
